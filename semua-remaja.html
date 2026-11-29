@@ -1,0 +1,742 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+      name="viewport"
+    />
+    <meta content="#fff8f5" name="theme-color" />
+    <title>Topik Semua Remaja | Garda Muda Sehat</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link href="css/style.css" rel="stylesheet" />
+    <script defer="" src="js/layout.js"></script>
+    <script defer="" src="js/artikel-data.js"></script>
+    <script defer="" src="js/artikel.js"></script>
+  </head>
+  <body
+    class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"
+    data-page="beranda"
+  >
+    <div id="app-header"></div>
+    <main
+      class="flex flex-col relative w-full bg-surface min-h-screen pt-20 pb-28 md:pb-24"
+      id="main"
+    >
+      <div class="flex flex-col w-full">
+        <div
+          class="w-full max-w-5xl mx-auto px-margin sm:px-margin-tablet md:px-margin-desktop py-space-md flex flex-col gap-space-lg"
+        >
+          <!-- Top Sub-Bar: Topic Switcher & Search -->
+          <div
+            class="flex flex-col sm:flex-row gap-space-sm sm:items-center justify-between"
+          >
+            <div class="flex items-center gap-space-xs">
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md"
+              >
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                Topik Semua Remaja • Netral &amp; Inklusif
+              </span>
+              <a
+                class="px-3 py-1.5 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                href="index.html#section-topik"
+              >
+                <span class="material-symbols-outlined text-[16px]"
+                  >swap_horiz</span
+                >
+                Ganti Topik
+              </a>
+            </div>
+            <!-- Quick Search Bar -->
+            <div class="relative w-full sm:w-80">
+              <span
+                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px] pointer-events-none"
+                >search</span
+              >
+              <input
+                aria-label="Cari nutrisi, stres, tidur, pubertas..."
+                class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline text-body-md font-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm transition-all"
+                placeholder="Cari nutrisi, stres, tidur, pubertas..."
+                type="search"
+              />
+            </div>
+          </div>
+          <!-- Hero Card with Kasa Mascot (Neutral) -->
+          <div
+            class="relative overflow-hidden rounded-xl bg-gradient-to-br from-surface-container-low via-surface-container to-secondary-fixed/40 p-space-md sm:p-space-xl shadow-sm"
+          >
+            <div
+              class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center"
+            >
+              <div
+                class="md:col-span-8 flex flex-col items-start gap-space-sm z-10"
+              >
+                <div
+                  class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shadow-xs"
+                >
+                  <span
+                    class="material-symbols-outlined text-[16px] text-primary"
+                    >verified</span
+                  >
+                  Ditinjau Medis • Ruang Ramah Semua Remaja
+                </div>
+                <h1
+                  class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight"
+                >
+                  Tumbuh Sehat, Percaya Diri Bersama Kasa!
+                </h1>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant max-w-xl"
+                >
+                  Ruang aman untuk semua remaja Indonesia tanpa memandang
+                  gender. Temukan jawaban seputar kesehatan fisik, emosional,
+                  nutrisi seimbang, dan tips sehari-hari tanpa rasa canggung
+                  atau dihakimi.
+                </p>
+                <div
+                  class="flex flex-wrap items-center gap-space-sm pt-space-xs"
+                >
+                  <a
+                    class="min-h-[44px] px-5 py-2.5 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg inline-flex items-center gap-2 shadow-sm transition-transform active:scale-95"
+                    href="#health-check"
+                  >
+                    <span class="material-symbols-outlined text-[20px]"
+                      >ecg_heart</span
+                    >
+                    Cek Mood &amp; Energi
+                  </a>
+                  <a
+                    class="min-h-[44px] px-5 py-2.5 rounded-full bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg inline-flex items-center gap-2 shadow-xs transition-colors"
+                    href="konsultasi.html"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[20px] text-secondary"
+                      >forum</span
+                    >
+                    Tanya Anonim
+                  </a>
+                </div>
+              </div>
+              <div
+                class="md:col-span-4 flex justify-center md:justify-end relative"
+              >
+                <div
+                  class="w-44 h-44 sm:w-52 sm:h-52 relative flex items-center justify-center"
+                >
+                  <div
+                    class="absolute inset-0 bg-primary-fixed/30 rounded-full blur-2xl transform scale-90"
+                  ></div>
+                  <img
+                    alt="Maskot Kasa Netral Garda Muda Sehat"
+                    class="w-full h-full object-contain relative z-10 drop-shadow-md animate-bounce-subtle"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwEcbngxbKCTrnE-H6kZ8mzm1ddb_vXTAvk65JzFyDyaD0t04zF7NBjPn9TvFAr8WzRyiDdVYsjtxMvJ8E5QW0wrePr2j65r_jk9fLrqvNZdlXocIZrVuwmWIMAWkVtljLZ3Fc8x_uUJNO5YO7AH081LGVpFJhPAVVQZ3Z3OHPwNDdXD-8dueLuu64D7eI2RpsaK8aq7YZvXWqvTQRUguoW9eYPCZIE3G0YJti98afCtJwNJ1L5gi"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Health Check & Mood Tracker Mini -->
+          <section
+            class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md sm:p-space-lg shadow-sm"
+            id="health-check"
+          >
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs"
+            >
+              <div>
+                <div class="flex items-center gap-2">
+                  <span
+                    class="material-symbols-outlined text-primary text-[24px]"
+                    >favorite</span
+                  >
+                  <h2 class="font-headline-sm text-headline-sm text-on-surface">
+                    Health Check &amp; Mood Tracker
+                  </h2>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Pantau suasana hatimu dan energimu dalam 20 detik!
+                </p>
+              </div>
+              <span
+                class="inline-flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant bg-surface-container px-3 py-1.5 rounded-full self-start sm:self-auto"
+              >
+                <span
+                  class="material-symbols-outlined text-[16px] text-tertiary"
+                  >lock</span
+                >
+                Data tersimpan di HP kamu saja, privat &amp; aman
+              </span>
+            </div>
+            <!-- Mood Selector (5 Emoticon Chips) -->
+            <div class="flex flex-col gap-space-xs mt-space-xs">
+              <label class="font-label-md text-label-md text-on-surface"
+                >Bagaimana perasaanmu sekarang?</label
+              >
+              <div class="grid grid-cols-5 gap-2 sm:gap-3" id="mood-container">
+                <button
+                  class="mood-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-secondary-fixed transition-all text-center min-h-[64px]"
+                  data-mood="senang"
+                  type="button"
+                >
+                  <span class="text-2xl mb-1">🥳</span>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface truncate w-full"
+                    >Semangat</span
+                  >
+                </button>
+                <button
+                  class="mood-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-primary-fixed text-on-primary-fixed transition-all text-center min-h-[64px] shadow-sm"
+                  data-mood="tenang"
+                  type="button"
+                >
+                  <span class="text-2xl mb-1">😊</span>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface font-bold truncate w-full"
+                    >Tenang</span
+                  >
+                </button>
+                <button
+                  class="mood-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-secondary-fixed transition-all text-center min-h-[64px]"
+                  data-mood="netral"
+                  type="button"
+                >
+                  <span class="text-2xl mb-1">😐</span>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface truncate w-full"
+                    >Biasa</span
+                  >
+                </button>
+                <button
+                  class="mood-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-secondary-fixed transition-all text-center min-h-[64px]"
+                  data-mood="lelah"
+                  type="button"
+                >
+                  <span class="text-2xl mb-1">🥱</span>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface truncate w-full"
+                    >Lelah</span
+                  >
+                </button>
+                <button
+                  class="mood-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-secondary-fixed transition-all text-center min-h-[64px]"
+                  data-mood="cemas"
+                  type="button"
+                >
+                  <span class="text-2xl mb-1">🥺</span>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface truncate w-full"
+                    >Cemas</span
+                  >
+                </button>
+              </div>
+            </div>
+            <!-- Quick Sliders / Trackers -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-space-md mt-space-xs"
+            >
+              <!-- Sleep Tracker -->
+              <div
+                class="flex flex-col gap-2 p-3.5 bg-surface-container-lowest rounded-DEFAULT shadow-xs"
+              >
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-label-md text-label-md text-on-surface flex items-center gap-1.5"
+                  >
+                    <span
+                      class="material-symbols-outlined text-primary text-[18px]"
+                      >bedtime</span
+                    >
+                    Tidur Semalam
+                  </span>
+                  <span
+                    class="font-label-lg text-label-lg text-primary"
+                    id="sleep-val"
+                    >7.5 Jam</span
+                  >
+                </div>
+                <input
+                  class="w-full accent-primary h-2 bg-surface-container rounded-lg cursor-pointer"
+                  id="sleep-range"
+                  max="12"
+                  min="3"
+                  step="0.5"
+                  type="range"
+                  value="7.5"
+                />
+                <div
+                  class="flex justify-between text-[11px] font-label-sm text-outline"
+                >
+                  <span>&lt; 5 jam (Kurang)</span>
+                  <span>7-9 jam (Ideal)</span>
+                  <span>&gt; 10 jam</span>
+                </div>
+              </div>
+              <!-- Water Hydration Stepper -->
+              <div
+                class="flex flex-col gap-2 p-3.5 bg-surface-container-lowest rounded-DEFAULT shadow-xs"
+              >
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-label-md text-label-md text-on-surface flex items-center gap-1.5"
+                  >
+                    <span
+                      class="material-symbols-outlined text-primary text-[18px]"
+                      >water_drop</span
+                    >
+                    Konsumsi Air Putih
+                  </span>
+                  <span
+                    class="font-label-lg text-label-lg text-primary"
+                    id="water-val"
+                    >6 / 8 Gelas</span
+                  >
+                </div>
+                <div class="flex items-center justify-between gap-3 mt-1">
+                  <div class="flex gap-1 flex-1">
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div class="h-3 flex-1 rounded-full bg-primary"></div>
+                    <div
+                      class="h-3 flex-1 rounded-full bg-surface-container"
+                    ></div>
+                    <div
+                      class="h-3 flex-1 rounded-full bg-surface-container"
+                    ></div>
+                  </div>
+                  <div class="flex items-center gap-1">
+                    <button
+                      class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center font-bold transition-colors"
+                      id="water-minus"
+                      type="button"
+                    >
+                      -
+                    </button>
+                    <button
+                      class="w-8 h-8 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center font-bold transition-colors"
+                      id="water-plus"
+                      type="button"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Kasa Feedback Mascot Bubble -->
+            <div
+              class="flex items-center gap-space-sm p-3.5 bg-surface-container-high rounded-DEFAULT mt-space-xs"
+            >
+              <div
+                class="w-12 h-12 shrink-0 bg-surface-container-lowest rounded-full p-1 shadow-xs flex items-center justify-center"
+              >
+                <img
+                  alt="Kasa Maskot"
+                  class="w-10 h-10 object-contain"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwEcbngxbKCTrnE-H6kZ8mzm1ddb_vXTAvk65JzFyDyaD0t04zF7NBjPn9TvFAr8WzRyiDdVYsjtxMvJ8E5QW0wrePr2j65r_jk9fLrqvNZdlXocIZrVuwmWIMAWkVtljLZ3Fc8x_uUJNO5YO7AH081LGVpFJhPAVVQZ3Z3OHPwNDdXD-8dueLuu64D7eI2RpsaK8aq7YZvXWqvTQRUguoW9eYPCZIE3G0YJti98afCtJwNJ1L5gi"
+                />
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-sm text-label-sm text-tertiary"
+                  >Kata Kasa Hari Ini:</span
+                >
+                <p class="font-body-md text-body-md text-on-surface">
+                  "Keren! Pola tidurmu 7.5 jam semalam sudah ideal. Tinggal
+                  tambah 2 gelas air putih lagi ya sebelum malam, supaya
+                  konsentrasi belajarmu tetap juara!"
+                </p>
+              </div>
+            </div>
+          </section>
+          <!-- Interactive Quiz Section -->
+          <section
+            class="flex flex-col gap-space-sm bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm"
+          >
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs"
+            >
+              <div>
+                <div
+                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm mb-1"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >psychology</span
+                  >
+                  Kuis Interaktif Remaja
+                </div>
+                <h2 class="font-headline-sm text-headline-sm text-on-surface">
+                  Kenali Tubuh &amp; Pikiranmu
+                </h2>
+              </div>
+              <span
+                class="inline-flex items-center gap-1 text-label-md font-label-md text-primary bg-primary-fixed px-3 py-1 rounded-full self-start sm:self-auto"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >military_tech</span
+                >
+                Badge: Penjaga Keseimbangan
+              </span>
+            </div>
+            <!-- Quiz Card -->
+            <div
+              class="bg-surface-container-low rounded-DEFAULT p-space-md flex flex-col gap-space-md mt-space-xs"
+            >
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="font-label-sm text-label-sm text-primary uppercase tracking-wide"
+                    >Topik: Manajemen Stres &amp; Waktu</span
+                  >
+                  <p class="font-title-md text-title-md text-on-surface">
+                    Ketika tugas sekolah menumpuk dan kepalamu mulai terasa
+                    penuh/panik, langkah pertama yang paling sehat menurut medis
+                    adalah:
+                  </p>
+                </div>
+                <span
+                  class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm shrink-0"
+                  >1 dari 5</span
+                >
+              </div>
+              <!-- Options -->
+              <div class="flex flex-col gap-2.5" id="quiz-options">
+                <button
+                  class="quiz-btn w-full text-left p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex items-center justify-between gap-3 min-h-[48px]"
+                  type="button"
+                >
+                  <span class="font-body-md text-body-md text-on-surface"
+                    ><strong class="font-label-md">A.</strong> Begadang
+                    semalaman sambil minum banyak minuman berkafein tinggi</span
+                  >
+                  <span
+                    class="material-symbols-outlined text-outline text-[20px] opt-icon"
+                    >radio_button_unchecked</span
+                  >
+                </button>
+                <button
+                  class="quiz-btn correct-opt w-full text-left p-3.5 rounded-DEFAULT bg-secondary-fixed/50 hover:bg-secondary-fixed text-on-surface transition-all flex items-center justify-between gap-3 min-h-[48px]"
+                  type="button"
+                >
+                  <span class="font-body-md text-body-md text-on-surface"
+                    ><strong class="font-label-md text-secondary">B.</strong>
+                    Ambil jeda 5-10 menit, latihan napas 4-7-8, lalu susun
+                    daftar prioritas</span
+                  >
+                  <span
+                    class="material-symbols-outlined text-secondary text-[20px] opt-icon"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >check_circle</span
+                  >
+                </button>
+                <button
+                  class="quiz-btn w-full text-left p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex items-center justify-between gap-3 min-h-[48px]"
+                  type="button"
+                >
+                  <span class="font-body-md text-body-md text-on-surface"
+                    ><strong class="font-label-md">C.</strong> Menunda semuanya
+                    dan scrolling medsos tanpa henti sampai subuh</span
+                  >
+                  <span
+                    class="material-symbols-outlined text-outline text-[20px] opt-icon"
+                    >radio_button_unchecked</span
+                  >
+                </button>
+              </div>
+              <!-- Feedback alert -->
+              <div
+                class="p-3 bg-secondary-fixed rounded-DEFAULT flex items-start gap-2.5 text-on-secondary-fixed"
+              >
+                <span
+                  class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5"
+                  >lightbulb</span
+                >
+                <span class="font-label-sm text-label-sm">
+                  <strong>Jawaban Tepat!</strong> Mengistirahatkan sistem saraf
+                  simpatik dengan teknik pernapasan membantu menurunkan hormon
+                  kortisol sehingga otak kembali jernih memilah prioritas.
+                </span>
+              </div>
+              <div
+                class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-xs"
+              >
+                <button
+                  class="w-full sm:w-auto px-4 py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors flex items-center justify-center gap-1.5"
+                  type="button"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >explore</span
+                  >
+                  Lihat 8+ Kuis Seru Lainnya (Mitos Gizi, Pubertas, dll)
+                </button>
+                <button
+                  class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors flex items-center justify-center gap-1"
+                  type="button"
+                >
+                  Soal Selanjutnya
+                  <span class="material-symbols-outlined text-[18px]"
+                    >arrow_forward</span
+                  >
+                </button>
+              </div>
+            </div>
+          </section>
+          <!-- Myth Buster Section (Mitos vs Fakta Medis) -->
+          <section class="flex flex-col gap-space-sm">
+            <div class="flex items-center justify-between">
+              <div>
+                <div
+                  class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm mb-1"
+                >
+                  <span class="material-symbols-outlined text-[16px] text-error"
+                    >auto_fix_high</span
+                  >
+                  Myth Buster Medis
+                </div>
+                <h2 class="font-headline-sm text-headline-sm text-on-surface">
+                  Mitos Populer vs Fakta Sebenarnya
+                </h2>
+              </div>
+              <button
+                class="hidden sm:inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:underline"
+                type="button"
+              >
+                Buka 15+ Mitos Lainnya
+                <span class="material-symbols-outlined text-[16px]"
+                  >chevron_right</span
+                >
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+              <!-- Myth Card 1 -->
+              <div
+                class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md shadow-sm"
+              >
+                <div class="flex items-center gap-2">
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-error text-on-error font-label-sm text-label-sm"
+                    >MITOS #01</span
+                  >
+                  <span class="font-label-md text-label-md text-outline"
+                    >Kesehatan Kulit</span
+                  >
+                </div>
+                <h3 class="font-title-md text-title-md text-on-surface">
+                  "Makan cokelat atau kacang langsung bikin muka jerawatan besok
+                  harinya?"
+                </h3>
+                <div
+                  class="p-3.5 bg-surface-container-lowest rounded-DEFAULT flex flex-col gap-1.5"
+                >
+                  <span
+                    class="font-label-sm text-label-sm text-primary flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >health_and_safety</span
+                    >
+                    Fakta Medis:
+                  </span>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Jerawat terutama dipicu oleh fluktuasi hormon pubertas,
+                    produksi minyak berlebih (sebum), penumpukan sel kulit mati,
+                    dan bakteri <em>C. acnes</em>. Cokelat murni bukan pemicu
+                    langsung jerawat dalam 24 jam! Namun makanan tinggi gula
+                    olahan memang dapat meningkatkan peradangan jika dikonsumsi
+                    berlebih.
+                  </p>
+                </div>
+              </div>
+              <!-- Myth Card 2 -->
+              <div
+                class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md shadow-sm"
+              >
+                <div class="flex items-center gap-2">
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-error text-on-error font-label-sm text-label-sm"
+                    >MITOS #02</span
+                  >
+                  <span class="font-label-md text-label-md text-outline"
+                    >Gaya Hidup</span
+                  >
+                </div>
+                <h3 class="font-title-md text-title-md text-on-surface">
+                  "Minum air es saat berkeringat bisa bikin pembuluh darah pecah
+                  atau paru-paru basah?"
+                </h3>
+                <div
+                  class="p-3.5 bg-surface-container-lowest rounded-DEFAULT flex flex-col gap-1.5"
+                >
+                  <span
+                    class="font-label-sm text-label-sm text-primary flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >health_and_safety</span
+                    >
+                    Fakta Medis:
+                  </span>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Air es yang diminum akan segera disesuaikan suhunya oleh
+                    sistem pencernaan dan tidak menyebabkan paru-paru basah.
+                    Istilah "paru-paru basah" dalam medis adalah pneumonia atau
+                    efusi pleura yang disebabkan oleh infeksi bakteri atau
+                    virus, bukan akibat minum air dingin setelah berolahraga.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="sm:hidden text-center mt-space-xs">
+              <button
+                class="w-full py-2.5 px-4 rounded-full bg-surface-container text-on-surface font-label-md text-label-md"
+                type="button"
+              >
+                Buka 15+ Mitos Remaja Lainnya
+              </button>
+            </div>
+          </section>
+          <!-- Selected Articles Section -->
+          <section class="flex flex-col gap-space-sm">
+            <div class="flex items-center justify-between">
+              <div>
+                <span
+                  class="font-label-sm text-label-sm text-primary uppercase tracking-wide"
+                  >Edukasi Santai</span
+                >
+                <h2 class="font-headline-sm text-headline-sm text-on-surface">
+                  Artikel &amp; Panduan Pilihan Kasa
+                </h2>
+              </div>
+              <a
+                class="font-label-md text-label-md text-primary hover:underline flex items-center gap-1"
+                href="artikel.html"
+              >
+                Lihat Semua Artikel
+                <span class="material-symbols-outlined text-[16px]"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-md"
+              data-artikel-pilihan=""
+              data-jalur="semua"
+              data-limit="3"
+            ></div>
+          </section>
+          <!-- Support Banner & Anonymous Hotline -->
+          <div
+            class="bg-gradient-to-r from-secondary-fixed via-surface-container to-primary-fixed rounded-lg p-space-md sm:p-space-lg shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-md"
+          >
+            <div class="flex items-center gap-space-md">
+              <div
+                class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center shrink-0 shadow-xs"
+              >
+                <img
+                  alt="Garda Muda Sehat Logo"
+                  class="w-9 h-9 object-contain"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-RQ0U0ESW7fKZUfq5MwAWbK-yxqEGZkKLgCtPx873sTJRrZbHT3OYLPdl0uhtLFL3paXag18uwYpxur4wAG9U2WiLEY8AADqqDT8eCEcGU0NwO8X95wIomAptlQtWc_X4WJ-OP9OQg-8PRCrmSAoX4yc9KJ6es5kd11XBqfnWzP929uha9QJa114Zse_-2PkfkpYFdJKU02l_SK102o3aj6vHwB9bzoIw2prUt6T3lBDYxrk-Jkmi"
+                />
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Punya pertanyaan yang bikin bingung?
+                </h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Konselor sebaya dan tenaga medis siap mendengarkan tanpa
+                  menghakimi. Bebas biaya dan anonim.
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+              <a
+                class="flex-1 sm:flex-initial min-h-[44px] px-4 py-2.5 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 transition-all"
+                href="konsultasi.html"
+              >
+                <span class="material-symbols-outlined text-[18px]">chat</span>
+                Tanya Anonim
+              </a>
+              <a
+                class="flex-1 sm:flex-initial min-h-[44px] px-4 py-2.5 rounded-full bg-surface-container-lowest hover:bg-surface-container-high text-error font-label-md text-label-md flex items-center justify-center gap-1.5 transition-all"
+                href="tel:119,8"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >phone_in_talk</span
+                >
+                Hotline 119 Ext 8
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script>
+        // Simple micro-interactions for health check
+        document.addEventListener("DOMContentLoaded", () => {
+          // Mood Chip Selector
+          const moodButtons = document.querySelectorAll(".mood-btn");
+          moodButtons.forEach((btn) => {
+            btn.addEventListener("click", () => {
+              moodButtons.forEach((b) => {
+                b.classList.remove(
+                  "bg-primary-fixed",
+                  "text-on-primary-fixed",
+                  "shadow-sm",
+                );
+                b.classList.add("bg-surface-container-lowest");
+              });
+              btn.classList.remove("bg-surface-container-lowest");
+              btn.classList.add(
+                "bg-primary-fixed",
+                "text-on-primary-fixed",
+                "shadow-sm",
+              );
+            });
+          });
+
+          // Sleep Slider
+          const sleepRange = document.getElementById("sleep-range");
+          const sleepVal = document.getElementById("sleep-val");
+          if (sleepRange && sleepVal) {
+            sleepRange.addEventListener("input", (e) => {
+              sleepVal.textContent = e.target.value + " Jam";
+            });
+          }
+
+          // Water Stepper
+          let waterCount = 6;
+          const waterVal = document.getElementById("water-val");
+          const waterPlus = document.getElementById("water-plus");
+          const waterMinus = document.getElementById("water-minus");
+
+          if (waterPlus && waterMinus && waterVal) {
+            waterPlus.addEventListener("click", () => {
+              if (waterCount < 12) {
+                waterCount++;
+                waterVal.textContent = `${waterCount} / 8 Gelas`;
+              }
+            });
+            waterMinus.addEventListener("click", () => {
+              if (waterCount > 0) {
+                waterCount--;
+                waterVal.textContent = `${waterCount} / 8 Gelas`;
+              }
+            });
+          }
+        });
+      </script>
+    </main>
+    <div id="app-nav"></div>
+  </body>
+</html>

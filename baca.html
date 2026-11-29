@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#fff8f5">
+<title>Baca Artikel | Garda Muda Sehat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/layout.js" defer></script>
+<script src="js/artikel-data.js" defer></script>
+<script src="js/artikel.js" defer></script>
+</head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen" data-page="artikel">
+<div id="app-header"></div>
+
+<main id="main" class="flex flex-col relative w-full pt-20 pb-28 bg-surface min-h-screen md:pb-24">
+  <div class="w-full max-w-3xl mx-auto px-4 sm:px-6 md:px-8 space-y-8">
+
+    <a href="artikel.html" class="inline-flex items-center gap-1 min-h-[44px] text-sm font-bold text-primary hover:underline">
+      <span aria-hidden="true" class="material-symbols-outlined text-[20px]">arrow_back</span>
+      Semua artikel
+    </a>
+
+    <!-- Diisi otomatis dari js/artikel-data.js berdasarkan ?slug= -->
+    <article id="artikel-isi" class="flex flex-col gap-5"></article>
+
+    <!-- Jika slug tidak ditemukan -->
+    <div id="artikel-tidak-ada" class="hidden flex-col items-center text-center gap-3 py-12">
+      <span aria-hidden="true" class="material-symbols-outlined text-[48px] text-outline">search_off</span>
+      <h1 class="font-headline text-2xl text-on-surface">Artikel tidak ditemukan</h1>
+      <p class="text-on-surface-variant">Mungkin artikelnya sudah dipindahkan. Yuk lihat artikel lainnya.</p>
+      <a href="artikel.html" class="min-h-[44px] px-5 py-2.5 rounded-full bg-primary text-on-primary text-sm font-bold inline-flex items-center">Lihat semua artikel</a>
+    </div>
+
+    <!-- Baca juga -->
+    <section aria-labelledby="baca-juga" id="baca-juga-wrap" class="space-y-4">
+      <h2 id="baca-juga" class="font-headline text-2xl text-on-surface">Baca juga</h2>
+      <div data-artikel-pilihan data-limit="2" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- Butuh bantuan -->
+    <section class="rounded-2xl bg-surface-container-high p-5 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
+      <div class="flex items-center gap-3">
+        <span aria-hidden="true" class="material-symbols-outlined text-[28px] text-secondary">support_agent</span>
+        <p class="text-sm text-on-surface-variant">Ada yang masih bikin bingung atau cemas? Kamu boleh bertanya tanpa nama.</p>
+      </div>
+      <a href="konsultasi.html" class="min-h-[44px] px-5 py-2.5 rounded-full bg-primary text-on-primary text-sm font-bold inline-flex items-center justify-center gap-2 shrink-0">
+        <span aria-hidden="true" class="material-symbols-outlined text-[18px]">lock</span> Tanya Anonim
+      </a>
+    </section>
+  </div>
+</main>
+
+<div id="app-nav"></div>
+
+<script>
+  /* Dijalankan sebelum artikel.js (yang ber-defer), jadi "Baca juga" sudah tahu slug yang dikecualikan */
+  (function () {
+    var slug = new URLSearchParams(location.search).get('slug');
+    var box = document.querySelector('[data-artikel-pilihan]');
+    if (box && slug) box.setAttribute('data-kecuali', slug);
+    document.addEventListener('DOMContentLoaded', function () {
+      var wrap = document.getElementById('artikel-isi');
+      var none = document.getElementById('artikel-tidak-ada');
+      var more = document.getElementById('baca-juga-wrap');
+      var art = ARTIKEL.filter(function (x) { return x.slug === slug; })[0];
+      if (!art) {
+        wrap.classList.add('hidden');
+        none.classList.remove('hidden'); none.classList.add('flex');
+        return;
+      }
+      var G = window.GMS_ARTIKEL;
+      var k = G.KATEGORI[art.kategori] || { label: art.kategori, tone: 'tertiary' };
+      var t = G.TONE[k.tone];
+      var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+      var tgl = new Date(art.tanggal + 'T00:00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+      document.title = art.judul + ' | Garda Muda Sehat';
+      wrap.innerHTML =
+        '<div class="flex flex-wrap items-center gap-2">' +
+          '<span class="px-3 py-1 rounded-full ' + t.bg + ' ' + t.text + ' text-xs font-bold">' + esc(k.label) + '</span>' +
+          '<span class="text-xs text-on-surface-variant inline-flex items-center gap-1"><span aria-hidden="true" class="material-symbols-outlined text-[14px]">schedule</span>' + art.menit + ' mnt baca</span>' +
+        '</div>' +
+        '<h1 class="font-headline text-3xl sm:text-4xl text-on-surface font-bold leading-tight tracking-tight">' + esc(art.judul) + '</h1>' +
+        '<p class="text-sm text-on-surface-variant inline-flex items-center gap-1 flex-wrap">' +
+          '<span aria-hidden="true" class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings:\'FILL\' 1;">verified</span>' +
+          '<span><strong>' + esc(art.reviewer) + '</strong> (' + esc(art.peran) + ') &bull; ' + tgl + '</span></p>' +
+        '<div class="w-full h-52 sm:h-72 rounded-2xl overflow-hidden ' + t.bg + '"><img class="w-full h-full object-cover" alt="' + esc(art.alt || art.judul) + '" src="' + esc(art.gambar) + '"></div>' +
+        '<div class="artikel-isi">' + art.isi + '</div>' +
+        '<div class="rounded-2xl ' + t.bg + ' p-5">' +
+          '<p class="font-headline text-xl text-on-surface mb-1 inline-flex items-center gap-2"><span aria-hidden="true" class="material-symbols-outlined">lightbulb</span>Intinya</p>' +
+          '<p class="text-on-surface">' + esc(art.intinya) + '</p>' +
+        '</div>' +
+        '<p class="text-xs text-on-surface-variant">Sumber rujukan: (isi dengan Kemenkes RI / WHO / IDAI saat konten final). ' +
+          'Informasi ini untuk edukasi dan bukan pengganti konsultasi dengan tenaga kesehatan.</p>';
+    });
+  })();
+</script>
+</body>
+</html>
