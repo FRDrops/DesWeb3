@@ -1,338 +1,85 @@
-<!doctype html>
-
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-      name="viewport"
-    />
-    <meta content="#fff8f5" name="theme-color" />
-    <title>Artikel Kesehatan Remaja | Garda Muda Sehat</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script src="js/tailwind-config.js"></script>
-    <link href="css/style.css" rel="stylesheet" />
-    <script defer="" src="js/layout.js"></script>
-    <script defer="" src="js/artikel-data.js"></script>
-    <script defer="" src="js/artikel.js"></script>
-  </head>
-  <body
-    class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"
-    data-page="artikel"
-  >
-    <div id="app-header"></div>
-    <main
-      class="flex flex-col relative w-full bg-surface min-h-screen pt-20 pb-28 md:pb-24"
-      id="main"
-    >
-      <div class="flex flex-col w-full">
-        <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 md:px-8 space-y-6">
-          <!-- Page Title & Subtitle Section -->
-          <div class="flex flex-col gap-2 pt-1">
-            <div
-              class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-semibold"
-            >
-              <span
-                class="material-symbols-outlined text-[16px] text-primary"
-                style="font-variation-settings: &quot;FILL&quot; 1"
-                >verified</span
-              >
-              <span>Edukasi Terverifikasi Medis</span>
-            </div>
-            <h1
-              class="font-headline text-3xl sm:text-4xl text-on-surface font-bold tracking-tight leading-tight"
-            >
-              Artikel Kesehatan Remaja
-            </h1>
-            <p
-              class="font-body text-base sm:text-lg text-on-surface-variant leading-relaxed max-w-2xl"
-            >
-              Informasi kesehatan tubuh, pikiran, dan masa pubertas yang santai,
-              tepercaya, dan ditinjau oleh tenaga kesehatan.
-            </p>
-          </div>
-          <!-- Search Input & Quick Filter Bar -->
-          <div class="relative w-full">
-            <div
-              class="relative flex items-center w-full rounded-2xl bg-surface-container-lowest shadow-sm transition-all focus-within:shadow-md"
-            >
-              <span
-                aria-hidden="true"
-                class="material-symbols-outlined text-outline text-[22px] ml-4 shrink-0"
-                >search</span
-              >
-              <input
-                aria-label="Cari artikel kesehatan, tips nutrisi, haid, jerawat..."
-                class="w-full bg-transparent py-3.5 pl-3 pr-12 text-sm sm:text-base text-on-surface placeholder:text-outline font-body focus:outline-none border-0 ring-0"
-                id="article-search-input"
-                placeholder="Cari artikel kesehatan, tips nutrisi, haid, jerawat..."
-                type="text"
-              />
-              <button
-                aria-label="Filter tambahan"
-                class="absolute right-2 p-2 rounded-xl text-outline hover:text-primary hover:bg-surface-container transition-colors flex items-center justify-center min-w-[40px] min-h-[40px]"
-                id="search-filter-btn"
-                type="button"
-              >
-                <span class="material-symbols-outlined text-[20px]">tune</span>
-              </button>
-            </div>
-          </div>
-          <!-- Horizontal Category Filter Chips -->
-          <div
-            class="w-full overflow-x-auto no-scrollbar py-1 -mx-4 px-4 sm:mx-0 sm:px-0"
-          >
-            <div
-              class="flex items-center gap-2 min-w-max pb-1"
-              id="filter-chips-container"
-            >
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-primary text-on-primary shadow-xs"
-                data-category="all"
-                type="button"
-              >
-                Semua Topik
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="gizi"
-                type="button"
-              >
-                Gizi &amp; Energi
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="mental"
-                type="button"
-              >
-                Kesehatan Mental
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="putra"
-                type="button"
-              >
-                Pubertas Putra
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="reproduksi"
-                type="button"
-              >
-                Haid &amp; Reproduksi
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="kulit"
-                type="button"
-              >
-                Kulit &amp; Kebersihan
-              </button>
-              <button
-                class="category-chip px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
-                data-category="tidur"
-                type="button"
-              >
-                Olahraga &amp; Tidur
-              </button>
-            </div>
-          </div>
-          <!-- Featured Hero Article Card -->
-          <article
-            class="w-full rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col md:flex-row"
-          >
-            <div
-              class="relative w-full md:w-5/12 h-52 md:h-auto overflow-hidden bg-primary-fixed shrink-0"
-            >
-              <img
-                alt="Ilustrasi mood swing dan hormon remaja"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                data-alt="Editorial flat vector digital illustration of an Indonesian teenage student reflecting in a cozy warm bedroom with warm pastel colors, soft gradients of blue and peach, floating geometric mood icons, clean lines, serene and empathetic adolescent health concept."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuANPz8WEzbXLgk5-udOKdapddSpsDFcG88XHzR44DKuYdxfFSrP6yrEOeJ5mI2HZhXnEfVA70dBuUqhvP7sgQzFPvVH3v2JNzO_NxyWSybahW-V1l6yTVbc6TFMUgX7hYC3W3rZTSDdeGp9509mWy7rFlUWE2cOwYO3qQPf4oMyTqgABzqnyCstm63Jx1tonS3krsY1xM5LEF0cYiolY8S3_MeXINrc9fiCWwJTYes"
-              />
-              <div
-                class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary text-xs font-bold shadow-xs"
-              >
-                <span
-                  class="material-symbols-outlined text-[15px]"
-                  style="font-variation-settings: &quot;FILL&quot; 1"
-                  >star</span
-                >
-                <span>Sorotan Utama</span>
-              </div>
-            </div>
-            <div
-              class="p-5 sm:p-6 md:p-8 flex flex-col justify-between flex-1 gap-4"
-            >
-              <div class="space-y-3">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span
-                    class="px-3 py-1 rounded-full text-xs font-bold bg-primary-fixed text-on-primary-fixed"
-                  >
-                    Kesehatan Mental &amp; Hormon
-                  </span>
-                  <div
-                    class="flex items-center gap-1 text-xs text-on-surface-variant font-medium"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[16px] text-primary"
-                      style="font-variation-settings: &quot;FILL&quot; 1"
-                      >check_circle</span
-                    >
-                    <span>Ditinjau Medis</span>
-                  </div>
-                </div>
-                <h2
-                  class="font-headline text-2xl sm:text-3xl font-bold text-on-surface group-hover:text-primary transition-colors leading-tight"
-                >
-                  Membedah Perubahan Hormon: Kenapa Mood Swing Sering Datang
-                  Tiba-Tiba?
-                </h2>
-                <p
-                  class="font-body text-sm sm:text-base text-on-surface-variant leading-relaxed line-clamp-3"
-                >
-                  Memahami fluktuasi hormon estrogen dan testosteron di masa
-                  pubertas serta cara tenang menghadapinya tanpa rasa bersalah
-                  dan overthinking.
-                </p>
-              </div>
-              <div
-                class="flex flex-wrap items-center justify-between gap-3 pt-2"
-              >
-                <div class="flex items-center gap-2.5">
-                  <div
-                    class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed text-xs font-bold"
-                  >
-                    DS
-                  </div>
-                  <div class="text-xs">
-                    <p class="font-medium text-on-surface">dr. Sarah, Sp.KJ</p>
-                    <p class="text-on-surface-variant">
-                      5 mnt baca • 24 Maret 2025
-                    </p>
-                  </div>
-                </div>
-                <a
-                  class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-primary text-on-primary text-xs sm:text-sm font-semibold hover:bg-primary-container transition-colors shadow-xs"
-                  href="baca.html?slug=mood-swing-hormon"
-                >
-                  <span>Baca Selengkapnya</span>
-                  <span class="material-symbols-outlined text-[16px]"
-                    >arrow_forward</span
-                  >
-                </a>
-              </div>
-            </div>
-          </article>
-          <!-- Section Heading: Daftar Artikel Terbaru -->
-          <div class="flex items-center justify-between pt-4">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-6 rounded-full bg-primary"></span>
-              <h2
-                class="font-headline text-xl sm:text-2xl font-bold text-on-surface"
-              >
-                Artikel Terbaru
-              </h2>
-            </div>
-            <span
-              class="text-xs text-on-surface-variant font-medium"
-              id="article-count"
-              >Menampilkan 6 artikel</span
-            >
-          </div>
-          <!-- Responsive Grid of Articles (1 col on mobile, 2 cols on tablet, 3 cols on desktop) -->
-          <div
-            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"
-            data-artikel-daftar=""
-            data-kecuali="mood-swing-hormon"
-            id="article-grid"
-          ></div>
-          <!-- Empty State (Hidden by default, shown by search/filter JS) -->
-          <div
-            class="hidden flex-col items-center justify-center p-8 rounded-2xl bg-surface-container-lowest text-center space-y-3"
-            id="no-articles-state"
-          >
-            <div
-              class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-outline"
-            >
-              <span class="material-symbols-outlined text-[28px]"
-                >search_off</span
-              >
-            </div>
-            <h3 class="font-headline text-xl font-bold text-on-surface">
-              Artikel Tidak Ditemukan
-            </h3>
-            <p class="font-body text-sm text-on-surface-variant max-w-sm">
-              Coba gunakan kata kunci lain seperti "haid", "stres", "jerawat",
-              atau bersihkan filter kategori.
-            </p>
-            <button
-              class="px-4 py-2 rounded-full bg-primary text-on-primary text-xs font-semibold hover:bg-primary-container transition-colors"
-              id="reset-filter-btn"
-              type="button"
-            >
-              Tampilkan Semua Artikel
-            </button>
-          </div>
-          <!-- Interactive Help / Consultation Callout Banner -->
-          <section
-            class="w-full rounded-2xl bg-gradient-to-br from-surface-container to-surface-container-high p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm"
-          >
-            <div class="flex items-start gap-4">
-              <div
-                class="w-12 h-12 rounded-2xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-xs"
-              >
-                <span class="material-symbols-outlined text-[26px]"
-                  >chat_bubble</span
-                >
-              </div>
-              <div class="space-y-1">
-                <h3
-                  class="font-headline text-xl sm:text-2xl font-bold text-on-surface"
-                >
-                  Punya Pertanyaan Spesifik yang Belum Terjawab?
-                </h3>
-                <p class="font-body text-sm text-on-surface-variant max-w-xl">
-                  Tanyakan langsung secara rahasia dan tanpa nama kepada
-                  konselor medis sebaya atau hubungi bantuan darurat 24/7.
-                </p>
-              </div>
-            </div>
-            <div
-              class="flex flex-wrap items-center gap-3 w-full md:w-auto shrink-0"
-            >
-              <a
-                class="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-primary text-on-primary text-xs sm:text-sm font-semibold hover:bg-primary-container transition-all shadow-xs min-h-[44px]"
-                data-path="konsultasi"
-                href="konsultasi.html"
-              >
-                <span class="material-symbols-outlined text-[18px]">lock</span>
-                <span>Tanya Anonim</span>
-              </a>
-              <a
-                class="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-surface-container-lowest text-error text-xs sm:text-sm font-semibold hover:bg-error-container hover:text-on-error-container transition-all min-h-[44px]"
-                href="tel:119,8"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >emergency</span
-                >
-                <span>Hotline 119 ext 8</span>
-              </a>
-            </div>
-          </section>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Artikel Kesehatan Remaja | Garda Muda Sehat</title>
+  <meta name="description" content="Kumpulan artikel kesehatan remaja: haid, pubertas putra, kesehatan mental, gizi, kulit, olahraga, dan tidur.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="artikel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Garda Muda Sehat">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Artikel Kesehatan Remaja | Garda Muda Sehat">
+  <meta property="og:description" content="Kumpulan artikel kesehatan remaja dengan bahasa santai.">
+  <meta property="og:url" content="artikel.html">
+  <meta property="og:image" content="img/gms-logo.png">
+  <meta name="theme-color" content="#fff8f5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23004acf'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff8f5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;icon_names=accessibility_new,add,arrow_back,arrow_forward,article,battery_2_bar,battery_5_bar,battery_full,bedtime,calendar_month,call,cancel,check_circle,checklist,clean_hands,content_copy,delete,delete_forever,directions,directions_run,diversity_3,edit_calendar,edit_note,emergency,error,exercise,expand_more,face,female,healing,help,home,info,lightbulb,local_hospital,location_off,location_on,logout,map,menu_book,military_tech,monitor_heart,more_horiz,my_location,pending,psychology,quiz,radio_button_unchecked,record_voice_over,remove,replay,restaurant,save,school,search,search_off,self_improvement,sentiment_neutral,sentiment_stressed,sentiment_very_satisfied,shield_lock,shower,spa,swap_horiz,task_alt,water_drop&amp;display=block">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/layout.js" defer></script>
+  <script src="js/artikel-data.js" defer></script>
+  <script src="js/artikel.js" defer></script>
+</head>
+<body data-page="artikel">
+  <div id="app-header"></div>
+
+  <main id="main" class="page">
+    <div class="container">
+
+      <header class="page-intro">
+        <h1>Artikel kesehatan remaja</h1>
+        <p class="lead">Informasi seputar tubuh, pikiran, dan masa pubertas dengan bahasa santai. Artikel masih menunggu tinjauan tenaga kesehatan, jadi gunakan sebagai pengetahuan umum.</p>
+      </header>
+
+      <section aria-label="Cari dan saring artikel" class="stack">
+        <form class="search" role="search" action="artikel.html" method="get">
+          <label for="article-search-input" class="visually-hidden">Cari artikel</label>
+          <span class="ms" aria-hidden="true">search</span>
+          <input class="input" id="article-search-input" name="q" type="search" placeholder="Cari judul atau topik, mis. haid, stres, jerawat" autocomplete="off">
+        </form>
+        <div class="chips chips--scroll" role="group" aria-label="Saring berdasarkan kategori">
+          <button type="button" class="chip category-chip" data-category="all" aria-pressed="true">Semua</button>
+          <button type="button" class="chip category-chip" data-category="gizi" aria-pressed="false">Gizi &amp; Energi</button>
+          <button type="button" class="chip category-chip" data-category="mental" aria-pressed="false">Kesehatan Mental</button>
+          <button type="button" class="chip category-chip" data-category="putra" aria-pressed="false">Pubertas Putra</button>
+          <button type="button" class="chip category-chip" data-category="reproduksi" aria-pressed="false">Haid &amp; Reproduksi</button>
+          <button type="button" class="chip category-chip" data-category="kulit" aria-pressed="false">Kulit &amp; Kebersihan</button>
+          <button type="button" class="chip category-chip" data-category="tidur" aria-pressed="false">Olahraga &amp; Tidur</button>
         </div>
-      </div>
-    </main>
-    <div id="app-nav"></div>
-  </body>
+        <p id="article-count" class="muted small" role="status" aria-live="polite"></p>
+      </section>
+
+      <section aria-labelledby="judul-daftar" class="stack">
+        <h2 id="judul-daftar" class="visually-hidden">Daftar artikel</h2>
+        <div id="article-featured"></div>
+        <div id="article-grid" class="grid grid--3"></div>
+        <div id="no-articles-state" class="empty" hidden>
+          <span class="ms" aria-hidden="true">search_off</span>
+          <h3>Artikel tidak ditemukan</h3>
+          <p class="muted">Coba kata kunci lain seperti "haid", "stres", atau "jerawat", atau tampilkan semua kategori.</p>
+          <button id="reset-filter-btn" type="button" class="btn btn-primary">Tampilkan semua artikel</button>
+        </div>
+      </section>
+
+      <section class="help-panel" aria-labelledby="judul-bantuan">
+        <div class="stack-sm">
+          <h2 id="judul-bantuan">Pertanyaanmu belum terjawab?</h2>
+          <p>Tulis pertanyaan tanpa nama sebagai catatan di perangkatmu, lalu bawa ke guru BK, orang tua, atau puskesmas. Dalam keadaan darurat, hubungi 112 atau 119.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-pink" href="konsultasi.html"><span class="ms" aria-hidden="true">edit_note</span>Tanya Anonim</a>
+          <a class="btn btn-outline" href="tel:112"><span class="ms" aria-hidden="true">call</span>Darurat 112</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div id="app-footer"></div>
+</body>
 </html>
