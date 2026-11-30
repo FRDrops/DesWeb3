@@ -1,288 +1,189 @@
-<!doctype html>
-
+<!DOCTYPE html>
 <html lang="id">
   <head>
-    <meta charset="utf-8" />
-    <meta
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-      name="viewport"
-    />
-    <meta content="#fff8f5" name="theme-color" />
-    <title>Beranda | Garda Muda Sehat</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script src="js/tailwind-config.js"></script>
-    <link href="css/style.css" rel="stylesheet" />
-    <script defer="" src="js/layout.js"></script>
-    <script defer="" src="js/artikel-data.js"></script>
-    <script defer="" src="js/artikel.js"></script>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+    <meta content="#fff8f5" name="theme-color"/>
+    <title>
+      Beranda | Garda Muda Sehat
+    </title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
+    </script>
+    <script src="js/tailwind-config.js">
+    </script>
+    <link href="css/style.css" rel="stylesheet"/>
+    <script defer="" src="js/layout.js">
+    </script>
+    <script defer="" src="js/artikel-data.js">
+    </script>
+    <script defer="" src="js/artikel.js">
+    </script>
   </head>
-  <body
-    class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"
-    data-page="beranda"
-  >
-    <div id="app-header"></div>
-    <main
-      class="flex flex-col relative w-full bg-surface min-h-screen pt-20 pb-28 md:pb-24"
-      id="main"
-    >
-      <div
-        class="flex flex-col w-full max-w-5xl mx-auto px-4 md:px-8 space-y-6"
-      >
+  <body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen" data-page="beranda">
+    <div id="app-header">
+    </div>
+    <main class="flex flex-col relative w-full bg-surface min-h-screen pt-20 pb-28 md:pb-24" id="main">
+      <div class="flex flex-col w-full max-w-5xl mx-auto px-4 md:px-8 space-y-6">
         <!-- 1. Search Bar Kesehatan Remaja -->
         <section aria-label="Pencarian Kesehatan" class="w-full">
           <div class="relative w-full flex items-center">
-            <div
-              class="absolute left-3.5 flex items-center pointer-events-none text-outline"
-            >
-              <span class="material-symbols-outlined text-[20px]">search</span>
+            <div class="absolute left-3.5 flex items-center pointer-events-none text-outline">
+              <span class="material-symbols-outlined text-[20px]">
+                search
+              </span>
             </div>
-            <input
-              aria-label="Cari topik atau informasi kesehatan remaja..."
-              class="w-full h-11 pl-11 pr-11 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline text-sm shadow-sm border border-outline-variant/40 focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-low transition-all"
-              id="search-topics"
-              placeholder="Cari topik atau informasi kesehatan remaja..."
-              type="search"
-            />
+            <input aria-label="Cari topik atau informasi kesehatan remaja..." class="w-full h-11 pl-11 pr-11 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline text-sm shadow-sm border border-outline-variant/40 focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-low transition-all" id="search-topics" placeholder="Cari topik atau informasi kesehatan remaja..." type="search"/>
             <div class="absolute right-2 flex items-center">
-              <button
-                aria-label="Filter cepat"
-                class="w-8 h-8 rounded-full bg-surface-container inline-flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"
-                type="button"
-              >
-                <span class="material-symbols-outlined text-[18px]">tune</span>
+              <button aria-label="Filter cepat" class="w-8 h-8 rounded-full bg-surface-container inline-flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" type="button">
+                <span class="material-symbols-outlined text-[18px]">
+                  tune
+                </span>
               </button>
             </div>
           </div>
         </section>
         <!-- 2. Hero Banner Ramah Remaja -->
-        <section
-          class="w-full bg-gradient-to-br from-surface-container-high via-surface-container to-surface-variant rounded-2xl p-5 md:p-7 shadow-sm relative overflow-hidden border border-surface-container-high"
-        >
+        <section class="w-full bg-gradient-to-br from-surface-container-high via-surface-container to-surface-variant rounded-2xl p-5 md:p-7 shadow-sm relative overflow-hidden border border-surface-container-high">
           <!-- Decorative Ambient Blobs -->
-          <div
-            class="absolute -top-12 -right-12 w-48 h-48 bg-primary/10 rounded-full blur-2xl pointer-events-none"
-          ></div>
-          <div
-            class="absolute -bottom-10 -left-10 w-44 h-44 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none"
-          ></div>
-          <div
-            class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-center"
-          >
+          <div class="absolute -top-12 -right-12 w-48 h-48 bg-primary/10 rounded-full blur-2xl pointer-events-none">
+          </div>
+          <div class="absolute -bottom-10 -left-10 w-44 h-44 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none">
+          </div>
+          <div class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-center">
             <!-- Left Content -->
             <div class="md:col-span-7 flex flex-col items-start space-y-3">
               <!-- Trust Badge -->
-              <div
-                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-xs border border-surface-container"
-              >
-                <span
-                  class="material-symbols-outlined text-[16px] text-primary"
-                  style="font-variation-settings: &quot;FILL&quot; 1"
-                  >verified_user</span
-                >
-                <span class="text-xs font-semibold text-primary tracking-wide"
-                  >Diverifikasi Tenaga Kesehatan • Ruang Aman Remaja</span
-                >
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-xs border border-surface-container">
+                <span class="material-symbols-outlined text-[16px] text-primary" style='font-variation-settings: "FILL" 1'>
+                  verified_user
+                </span>
+                <span class="text-xs font-semibold text-primary tracking-wide">
+                  Diverifikasi Tenaga Kesehatan • Ruang Aman Remaja
+                </span>
               </div>
-              <h1
-                class="font-headline text-3xl md:text-4xl text-on-surface tracking-tight leading-tight"
-              >
-                Kenali Dirimu, <br class="hidden sm:inline" /><span
-                  class="text-primary"
-                  >Jaga Sehatmu!</span
-                >
+              <h1 class="font-headline text-3xl md:text-4xl text-on-surface tracking-tight leading-tight">
+                Kenali Dirimu,
+                <br class="hidden sm:inline"/>
+                <span class="text-primary">
+                  Jaga Sehatmu!
+                </span>
               </h1>
-              <p
-                class="text-sm md:text-base text-on-surface-variant leading-relaxed"
-              >
+              <p class="text-sm md:text-base text-on-surface-variant leading-relaxed">
                 Cari informasi kesehatan remaja yang tepercaya, tanya dokter
-                tanpa rasa cemas, dan temukan puskesmas ramah remaja terdekat.
+                                tanpa rasa cemas, dan temukan puskesmas ramah remaja terdekat.
               </p>
               <!-- CTA Buttons -->
-              <div
-                class="flex flex-wrap items-center gap-3 pt-1 w-full sm:w-auto"
-              >
-                <a
-                  class="min-h-[42px] px-5 py-2 rounded-full bg-primary text-on-primary text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-sm hover:opacity-95 active:scale-98 transition-all"
-                  href="konsultasi.html"
-                >
-                  <span
-                    class="material-symbols-outlined text-[18px]"
-                    style="font-variation-settings: &quot;FILL&quot; 1"
-                    >lock</span
-                  >
-                  <span>Tanya Anonim</span>
+              <div class="flex flex-wrap items-center gap-3 pt-1 w-full sm:w-auto">
+                <a class="min-h-[42px] px-5 py-2 rounded-full bg-primary text-on-primary text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-sm hover:opacity-95 active:scale-98 transition-all" href="konsultasi.html">
+                  <span class="material-symbols-outlined text-[18px]" style='font-variation-settings: "FILL" 1'>
+                    lock
+                  </span>
+                  <span>
+                    Tanya Anonim
+                  </span>
                 </a>
-                <a
-                  class="min-h-[42px] px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-sm hover:bg-surface-container transition-all border border-surface-container-high"
-                  href="faskes.html"
-                >
-                  <span
-                    class="material-symbols-outlined text-[18px] text-secondary"
-                    >location_on</span
-                  >
-                  <span>Cari Faskes</span>
+                <a class="min-h-[42px] px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-sm hover:bg-surface-container transition-all border border-surface-container-high" href="faskes.html">
+                  <span class="material-symbols-outlined text-[18px] text-secondary">
+                    location_on
+                  </span>
+                  <span>
+                    Cari Faskes
+                  </span>
                 </a>
               </div>
             </div>
             <!-- Right Mascot Illustration -->
-            <div
-              class="md:col-span-5 flex justify-center items-center relative mt-2 md:mt-0"
-            >
-              <div
-                class="relative w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 flex items-center justify-center"
-              >
-                <div
-                  class="absolute inset-0 bg-surface-container-lowest/60 rounded-full scale-90 blur-md"
-                ></div>
-                <img
-                  alt="Maskot Kasa Plaster Lucu Garda Muda Sehat"
-                  class="relative z-10 w-full h-full object-contain filter drop-shadow-md animate-pulse"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp90XErhiwDD1_bWYuMice9Jjsk96xYMVYk0RUsQV1ggTfNy2jEwFbGRx6cpKLYjZsFpycYTqzFi4jAnwmDcmMxoP-ctajteIEVEujH21vCSR8lQ8smJF029kOLfwW52g-_UsbbcB_ZabkcsXQWpux4-81d8LnNuPqO0u8Mcu_bMId8-O4plgp7ZCRPghu0AcYURFr4rB94bHPr59DHaxRw4Ko9uqQ-tnYwAp0chQeu8SjYIr5Rcl5"
-                  style="animation-duration: 3s"
-                />
+            <div class="md:col-span-5 flex justify-center items-center relative mt-2 md:mt-0">
+              <div class="relative w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 flex items-center justify-center">
+                <div class="absolute inset-0 bg-surface-container-lowest/60 rounded-full scale-90 blur-md">
+                </div>
+                <img alt="Maskot Kasa Plaster Lucu Garda Muda Sehat" class="relative z-10 w-full h-full object-contain filter drop-shadow-md animate-pulse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp90XErhiwDD1_bWYuMice9Jjsk96xYMVYk0RUsQV1ggTfNy2jEwFbGRx6cpKLYjZsFpycYTqzFi4jAnwmDcmMxoP-ctajteIEVEujH21vCSR8lQ8smJF029kOLfwW52g-_UsbbcB_ZabkcsXQWpux4-81d8LnNuPqO0u8Mcu_bMId8-O4plgp7ZCRPghu0AcYURFr4rB94bHPr59DHaxRw4Ko9uqQ-tnYwAp0chQeu8SjYIr5Rcl5" style="animation-duration: 3s"/>
               </div>
             </div>
           </div>
         </section>
         <!-- 3. Jelajahi Topik Kesehatan Remaja -->
-        <section
-          aria-labelledby="section-topik"
-          class="w-full flex flex-col space-y-4"
-          id="section-topik"
-        >
+        <section aria-labelledby="section-topik" class="w-full flex flex-col space-y-4" id="section-topik">
           <div class="flex items-baseline justify-between">
             <div class="flex items-center gap-2">
-              <h2
-                class="font-headline text-2xl text-on-surface"
-                id="section-topik"
-              >
+              <h2 class="font-headline text-2xl text-on-surface" id="section-topik">
                 Jelajahi Topik
               </h2>
-              <span
-                class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs"
-                >Pilihan opsional</span
-              >
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs">
+                Pilihan opsional
+              </span>
             </div>
-            <span class="text-xs text-outline">Pilih sesuai kebutuhanmu</span>
+            <span class="text-xs text-outline">
+              Pilih sesuai kebutuhanmu
+            </span>
           </div>
           <!-- 3 Responsive Cards (Grid) -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <!-- Card Pink: Haid & Pubertas Perempuan -->
-            <a
-              class="group flex flex-col items-center text-center p-5 rounded-2xl bg-secondary-fixed/40 hover:bg-secondary-fixed/60 transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-secondary-fixed"
-              href="remaja-putri.html"
-            >
-              <div
-                class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform"
-              >
-                <img
-                  alt="Kasa Pita Pink - Topik Haid &amp; Pubertas Perempuan"
-                  class="w-full h-full object-contain"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTSKMsn_unFwXKH4gtwATD8wmkIdfq4-7ZchLMvKbr5CBlGEMem3YxQKc8tT226UOZB0al4L7EiBBhjmcQ-YCp-PGIAujEqm5hyUgijq6vOBmMDoNpgPs7uvFhDNZj8LAq3kNPu9ic23E6eEAbRTlodW31YiVcxjQDLPOlffdUZ9-RfaalV2otSOp1975D95ppJr5a40X4QQLcXWkmyy9UX8uOPT83AS_Uc91vin_bzGwNJFnvb8SA"
-                />
+            <a class="group flex flex-col items-center text-center p-5 rounded-2xl bg-secondary-fixed/40 hover:bg-secondary-fixed/60 transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-secondary-fixed" href="remaja-putri.html">
+              <div class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+                <img alt="Kasa Pita Pink - Topik Haid &amp; Pubertas Perempuan" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTSKMsn_unFwXKH4gtwATD8wmkIdfq4-7ZchLMvKbr5CBlGEMem3YxQKc8tT226UOZB0al4L7EiBBhjmcQ-YCp-PGIAujEqm5hyUgijq6vOBmMDoNpgPs7uvFhDNZj8LAq3kNPu9ic23E6eEAbRTlodW31YiVcxjQDLPOlffdUZ9-RfaalV2otSOp1975D95ppJr5a40X4QQLcXWkmyy9UX8uOPT83AS_Uc91vin_bzGwNJFnvb8SA"/>
               </div>
-              <span
-                class="text-xs font-bold text-secondary uppercase tracking-wider mb-1"
-                >REMAJA PUTRI</span
-              >
-              <h3
-                class="font-headline text-lg text-on-surface font-bold group-hover:text-secondary transition-colors leading-snug"
-              >
+              <span class="text-xs font-bold text-secondary uppercase tracking-wider mb-1">
+                REMAJA PUTRI
+              </span>
+              <h3 class="font-headline text-lg text-on-surface font-bold group-hover:text-secondary transition-colors leading-snug">
                 Perubahan Tubuh &amp; Haid
               </h3>
               <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
                 Siklus menstruasi, kram, PMS, &amp; perawatan diri higienis.
               </p>
-              <span
-                class="mt-4 inline-flex items-center gap-1 text-xs text-secondary font-bold"
-              >
+              <span class="mt-4 inline-flex items-center gap-1 text-xs text-secondary font-bold">
                 Buka Topik
-                <span
-                  class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform"
-                  >arrow_forward</span
-                >
+                <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">
+                  arrow_forward
+                </span>
               </span>
             </a>
             <!-- Card Biru: Pubertas & Perubahan Suara Laki-Laki -->
-            <a
-              class="group flex flex-col items-center text-center p-5 rounded-2xl bg-primary-fixed/40 hover:bg-primary-fixed/60 transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-primary-fixed"
-              href="remaja-putra.html"
-            >
-              <div
-                class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform"
-              >
-                <img
-                  alt="Kasa Topi Biru - Topik Pubertas Putra"
-                  class="w-full h-full object-contain"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVypQPrvHR7T-auYGo4t2-3YfZThxlZxdvZieDtFWMFtDec0RLBFx8OMuSRk4nZ8wPrmCD1otFhCt0DakGBO_Zi4ev2-Qumc-V-nljZawCbCmAJE-GfIobxRF-eL4M4ZYD7ZX2m-Xg95qsBeFOIK33glCYx79LY4iQ2tYosL5wNwDWODI9kUfQgGT14KCzFMXw_bt3PNaBFTPxs8MkoeDR38tHwH152fcpBR71L-y8B5UTFfI-5t28"
-                />
+            <a class="group flex flex-col items-center text-center p-5 rounded-2xl bg-primary-fixed/40 hover:bg-primary-fixed/60 transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-primary-fixed" href="remaja-putra.html">
+              <div class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+                <img alt="Kasa Topi Biru - Topik Pubertas Putra" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVypQPrvHR7T-auYGo4t2-3YfZThxlZxdvZieDtFWMFtDec0RLBFx8OMuSRk4nZ8wPrmCD1otFhCt0DakGBO_Zi4ev2-Qumc-V-nljZawCbCmAJE-GfIobxRF-eL4M4ZYD7ZX2m-Xg95qsBeFOIK33glCYx79LY4iQ2tYosL5wNwDWODI9kUfQgGT14KCzFMXw_bt3PNaBFTPxs8MkoeDR38tHwH152fcpBR71L-y8B5UTFfI-5t28"/>
               </div>
-              <span
-                class="text-xs font-bold text-primary uppercase tracking-wider mb-1"
-                >REMAJA PUTRA</span
-              >
-              <h3
-                class="font-headline text-lg text-on-surface font-bold group-hover:text-primary transition-colors leading-snug"
-              >
+              <span class="text-xs font-bold text-primary uppercase tracking-wider mb-1">
+                REMAJA PUTRA
+              </span>
+              <h3 class="font-headline text-lg text-on-surface font-bold group-hover:text-primary transition-colors leading-snug">
                 Pubertas &amp; Suara
               </h3>
               <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
                 Jakun, perubahan suara, mimpi basah, &amp; kebersihan tubuh.
               </p>
-              <span
-                class="mt-4 inline-flex items-center gap-1 text-xs text-primary font-bold"
-              >
+              <span class="mt-4 inline-flex items-center gap-1 text-xs text-primary font-bold">
                 Buka Topik
-                <span
-                  class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform"
-                  >arrow_forward</span
-                >
+                <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">
+                  arrow_forward
+                </span>
               </span>
             </a>
             <!-- Card Netral: Semua Topik Remaja -->
-            <a
-              class="group flex flex-col items-center text-center p-5 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-surface-container-highest"
-              href="semua-remaja.html"
-            >
-              <div
-                class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform"
-              >
-                <img
-                  alt="Kasa Netral - Semua Topik Kesehatan Remaja"
-                  class="w-full h-full object-contain"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp90XErhiwDD1_bWYuMice9Jjsk96xYMVYk0RUsQV1ggTfNy2jEwFbGRx6cpKLYjZsFpycYTqzFi4jAnwmDcmMxoP-ctajteIEVEujH21vCSR8lQ8smJF029kOLfwW52g-_UsbbcB_ZabkcsXQWpux4-81d8LnNuPqO0u8Mcu_bMId8-O4plgp7ZCRPghu0AcYURFr4rB94bHPr59DHaxRw4Ko9uqQ-tnYwAp0chQeu8SjYIr5Rcl5"
-                />
+            <a class="group flex flex-col items-center text-center p-5 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-sm hover:shadow-md cursor-pointer relative overflow-hidden border border-surface-container-highest" href="semua-remaja.html">
+              <div class="w-20 h-20 mb-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+                <img alt="Kasa Netral - Semua Topik Kesehatan Remaja" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp90XErhiwDD1_bWYuMice9Jjsk96xYMVYk0RUsQV1ggTfNy2jEwFbGRx6cpKLYjZsFpycYTqzFi4jAnwmDcmMxoP-ctajteIEVEujH21vCSR8lQ8smJF029kOLfwW52g-_UsbbcB_ZabkcsXQWpux4-81d8LnNuPqO0u8Mcu_bMId8-O4plgp7ZCRPghu0AcYURFr4rB94bHPr59DHaxRw4Ko9uqQ-tnYwAp0chQeu8SjYIr5Rcl5"/>
               </div>
-              <span
-                class="text-xs font-bold text-tertiary uppercase tracking-wider mb-1"
-                >SEMUA REMAJA</span
-              >
-              <h3
-                class="font-headline text-lg text-on-surface font-bold group-hover:text-tertiary transition-colors leading-snug"
-              >
+              <span class="text-xs font-bold text-tertiary uppercase tracking-wider mb-1">
+                SEMUA REMAJA
+              </span>
+              <h3 class="font-headline text-lg text-on-surface font-bold group-hover:text-tertiary transition-colors leading-snug">
                 Semua Topik Remaja
               </h3>
               <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
                 Nutrisi gizi, kesehatan mental, relasi sehat, &amp; olahraga.
               </p>
-              <span
-                class="mt-4 inline-flex items-center gap-1 text-xs text-tertiary font-bold"
-              >
+              <span class="mt-4 inline-flex items-center gap-1 text-xs text-tertiary font-bold">
                 Jelajahi Semua
-                <span
-                  class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform"
-                  >arrow_forward</span
-                >
+                <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">
+                  arrow_forward
+                </span>
               </span>
             </a>
           </div>
@@ -290,315 +191,250 @@
         <!-- 4. Fitur Interaktif Remaja: Health Check Mini & Myth Buster -->
         <section class="w-full grid grid-cols-1 md:grid-cols-12 gap-5">
           <!-- Health Check Mini Card (Col 7) -->
-          <div
-            class="md:col-span-7 bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-surface-container flex flex-col justify-between"
-          >
+          <div class="md:col-span-7 bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-surface-container flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-3">
                 <div class="flex items-center gap-2">
-                  <div
-                    class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0"
-                  >
-                    <span class="material-symbols-outlined text-[18px]"
-                      >favorite</span
-                    >
+                  <div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+                    <span class="material-symbols-outlined text-[18px]">
+                      favorite
+                    </span>
                   </div>
                   <h3 class="font-headline text-xl text-on-surface">
                     Health Check Mini Hari Ini
                   </h3>
                 </div>
-                <span class="text-xs text-outline">Anonim &amp; Lokal</span>
+                <span class="text-xs text-outline">
+                  Anonim &amp; Lokal
+                </span>
               </div>
               <p class="text-sm text-on-surface-variant mb-4">
                 Cek energimu dalam 20 detik! Data hanya tersimpan di perangkatmu
-                sendiri.
+                                sendiri.
               </p>
               <!-- Dynamic Inputs -->
               <div class="space-y-3">
                 <!-- 1. Durasi Tidur -->
                 <div class="p-3 bg-surface-container-low rounded-xl">
                   <div class="flex justify-between items-center mb-1.5">
-                    <label
-                      class="text-xs font-medium text-on-surface flex items-center gap-1.5"
-                      for="sleep-slider"
-                    >
-                      <span
-                        class="material-symbols-outlined text-[18px] text-primary"
-                        >bedtime</span
-                      >
-                      <span>Tidur Semalam</span>
+                    <label class="text-xs font-medium text-on-surface flex items-center gap-1.5" for="sleep-slider">
+                      <span class="material-symbols-outlined text-[18px] text-primary">
+                        bedtime
+                      </span>
+                      <span>
+                        Tidur Semalam
+                      </span>
                     </label>
-                    <span
-                      class="font-headline text-base text-primary font-bold"
-                      id="sleep-value"
-                      >7 Jam</span
-                    >
+                    <span class="font-headline text-base text-primary font-bold" id="sleep-value">
+                      7 Jam
+                    </span>
                   </div>
-                  <input
-                    class="w-full accent-primary cursor-pointer h-2 bg-surface-container-high rounded-lg"
-                    id="sleep-slider"
-                    max="12"
-                    min="3"
-                    oninput="
-                      document.getElementById('sleep-value').innerText =
-                        this.value + ' Jam';
-                      updateMoodScore();
-                    "
-                    type="range"
-                    value="7"
-                  />
+                  <input class="w-full accent-primary cursor-pointer h-2 bg-surface-container-high rounded-lg" id="sleep-slider" max="12" min="3" oninput="
+                                            document.getElementById('sleep-value').innerText =
+                                                this.value + ' Jam';
+                                            updateMoodScore();
+                                        " type="range" value="7"/>
                 </div>
                 <!-- 2. Gelas Air -->
-                <div
-                  class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between"
-                >
-                  <div
-                    class="flex items-center gap-1.5 text-xs font-medium text-on-surface"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[18px] text-primary"
-                      >water_drop</span
-                    >
-                    <span>Hidrasi (Gelas Air)</span>
+                <div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between">
+                  <div class="flex items-center gap-1.5 text-xs font-medium text-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-primary">
+                      water_drop
+                    </span>
+                    <span>
+                      Hidrasi (Gelas Air)
+                    </span>
                   </div>
                   <div class="flex items-center gap-2">
-                    <button
-                      class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-on-surface hover:bg-surface-container-high text-sm transition-colors"
-                      onclick="adjustWater(-1)"
-                      type="button"
-                    >
+                    <button class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-on-surface hover:bg-surface-container-high text-sm transition-colors" onclick="adjustWater(-1)" type="button">
                       -
                     </button>
-                    <span
-                      class="font-headline text-base text-primary font-bold min-w-[24px] text-center"
-                      id="water-count"
-                      >4</span
-                    >
-                    <button
-                      class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-on-surface hover:bg-surface-container-high text-sm transition-colors"
-                      onclick="adjustWater(1)"
-                      type="button"
-                    >
+                    <span class="font-headline text-base text-primary font-bold min-w-[24px] text-center" id="water-count">
+                      4
+                    </span>
+                    <button class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center font-bold text-on-surface hover:bg-surface-container-high text-sm transition-colors" onclick="adjustWater(1)" type="button">
                       +
                     </button>
                   </div>
                 </div>
                 <!-- 3. Mood Hari Ini -->
                 <div class="p-3 bg-surface-container-low rounded-xl">
-                  <span class="text-xs font-medium text-on-surface block mb-2"
-                    >Suasana Hatimu Hari Ini:</span
-                  >
-                  <div
-                    class="grid grid-cols-4 gap-2 text-center"
-                    id="mood-selector"
-                  >
-                    <button
-                      class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs"
-                      onclick="selectMood(this, 'Bersemangat')"
-                      type="button"
-                    >
-                      <span class="text-xl mb-1">😄</span>
-                      <span>Semangat</span>
+                  <span class="text-xs font-medium text-on-surface block mb-2">
+                    Suasana Hatimu Hari Ini:
+                  </span>
+                  <div class="grid grid-cols-4 gap-2 text-center" id="mood-selector">
+                    <button class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs" onclick="selectMood(this, 'Bersemangat')" type="button">
+                      <span class="text-xl mb-1">
+                        😄
+                      </span>
+                      <span>
+                        Semangat
+                      </span>
                     </button>
-                    <button
-                      class="mood-btn p-2 rounded-xl bg-primary-fixed text-primary font-medium flex flex-col items-center transition-all shadow-xs text-xs"
-                      onclick="selectMood(this, 'Tenang')"
-                      type="button"
-                    >
-                      <span class="text-xl mb-1">😌</span>
-                      <span>Tenang</span>
+                    <button class="mood-btn p-2 rounded-xl bg-primary-fixed text-primary font-medium flex flex-col items-center transition-all shadow-xs text-xs" onclick="selectMood(this, 'Tenang')" type="button">
+                      <span class="text-xl mb-1">
+                        😌
+                      </span>
+                      <span>
+                        Tenang
+                      </span>
                     </button>
-                    <button
-                      class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs"
-                      onclick="selectMood(this, 'Lelah')"
-                      type="button"
-                    >
-                      <span class="text-xl mb-1">🥱</span>
-                      <span>Lelah</span>
+                    <button class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs" onclick="selectMood(this, 'Lelah')" type="button">
+                      <span class="text-xl mb-1">
+                        🥱
+                      </span>
+                      <span>
+                        Lelah
+                      </span>
                     </button>
-                    <button
-                      class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs"
-                      onclick="selectMood(this, 'Cemas')"
-                      type="button"
-                    >
-                      <span class="text-xl mb-1">🥺</span>
-                      <span>Cemas</span>
+                    <button class="mood-btn p-2 rounded-xl bg-surface-container hover:bg-surface-container-high flex flex-col items-center text-on-surface transition-all text-xs" onclick="selectMood(this, 'Cemas')" type="button">
+                      <span class="text-xl mb-1">
+                        🥺
+                      </span>
+                      <span>
+                        Cemas
+                      </span>
                     </button>
                   </div>
                 </div>
               </div>
             </div>
             <!-- Kasa Health Feedback Bubble -->
-            <div
-              class="mt-4 p-3 bg-primary-fixed/40 rounded-xl flex items-center gap-3 border border-primary-fixed"
-            >
-              <div
-                class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >smart_toy</span
-                >
+            <div class="mt-4 p-3 bg-primary-fixed/40 rounded-xl flex items-center gap-3 border border-primary-fixed">
+              <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[18px]">
+                  smart_toy
+                </span>
               </div>
-              <p
-                class="text-xs text-on-surface leading-relaxed"
-                id="kasa-feedback"
-              >
-                <strong>Kasa bilang:</strong> Pola tidur dan hidrasimu sudah
-                seimbang! Pertahankan 8 gelas sehari ya.
+              <p class="text-xs text-on-surface leading-relaxed" id="kasa-feedback">
+                <strong>
+                  Kasa bilang:
+                </strong>
+                Pola tidur dan hidrasimu sudah
+                                seimbang! Pertahankan 8 gelas sehari ya.
               </p>
             </div>
           </div>
           <!-- Myth Buster Card (Col 5) -->
           <div class="md:col-span-5 flex flex-col space-y-2">
             <div class="flex items-center gap-2">
-              <div
-                class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary shrink-0"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >lightbulb</span
-                >
+              <div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]">
+                  lightbulb
+                </span>
               </div>
               <h3 class="font-headline text-xl text-on-surface">
                 Myth Buster Remaja
               </h3>
             </div>
-            <div
-              class="w-full bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-surface-container flex-1 flex flex-col justify-between"
-            >
+            <div class="w-full bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-surface-container flex-1 flex flex-col justify-between">
               <div id="myth-card-content">
                 <div class="flex items-center justify-between mb-3">
-                  <span
-                    class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container text-xs font-bold inline-flex items-center gap-1"
-                  >
-                    <span class="material-symbols-outlined text-[14px]"
-                      >cancel</span
-                    >
+                  <span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container text-xs font-bold inline-flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[14px]">
+                      cancel
+                    </span>
                     MITOS POPULER
                   </span>
-                  <span class="text-xs text-outline">Pubertas &amp; Kulit</span>
+                  <span class="text-xs text-outline">
+                    Pubertas &amp; Kulit
+                  </span>
                 </div>
-                <h4
-                  class="font-headline text-base text-on-surface font-bold mb-3 leading-snug"
-                >
+                <h4 class="font-headline text-base text-on-surface font-bold mb-3 leading-snug">
                   "Sering cuci muka berkali-kali sehari bikin jerawat langsung
-                  hilang total?"
+                                    hilang total?"
                 </h4>
                 <div class="p-3 bg-surface-container-low rounded-xl">
-                  <div
-                    class="inline-flex items-center gap-1.5 text-primary mb-1"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[16px]"
-                      style="font-variation-settings: &quot;FILL&quot; 1"
-                      >check_circle</span
-                    >
-                    <span class="text-xs font-bold">FAKTA MEDIS</span>
+                  <div class="inline-flex items-center gap-1.5 text-primary mb-1">
+                    <span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1'>
+                      check_circle
+                    </span>
+                    <span class="text-xs font-bold">
+                      FAKTA MEDIS
+                    </span>
                   </div>
                   <p class="text-xs text-on-surface-variant leading-relaxed">
                     Mencuci muka berlebihan justru merusak skin barrier alami
-                    dan memicu produksi minyak lebih banyak. Cukup cuci muka 2
-                    kali sehari dengan pembersih berformula lembut.
+                                        dan memicu produksi minyak lebih banyak. Cukup cuci muka 2
+                                        kali sehari dengan pembersih berformula lembut.
                   </p>
                 </div>
               </div>
-              <button
-                class="mt-4 w-full min-h-[40px] py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface text-xs font-bold inline-flex items-center justify-center gap-2 transition-colors active:scale-98"
-                onclick="shuffleMyth()"
-                type="button"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >casino</span
-                >
-                <span>Buka Mitos Lainnya</span>
+              <button class="mt-4 w-full min-h-[40px] py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface text-xs font-bold inline-flex items-center justify-center gap-2 transition-colors active:scale-98" onclick="shuffleMyth()" type="button">
+                <span class="material-symbols-outlined text-[18px]">
+                  casino
+                </span>
+                <span>
+                  Buka Mitos Lainnya
+                </span>
               </button>
             </div>
           </div>
         </section>
         <!-- 5. Bagian Artikel Terbaru -->
-        <section
-          aria-labelledby="section-artikel"
-          class="w-full flex flex-col space-y-4"
-        >
+        <section aria-labelledby="section-artikel" class="w-full flex flex-col space-y-4">
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
-              <div
-                class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >article</span
-                >
+              <div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[18px]">
+                  article
+                </span>
               </div>
-              <h2
-                class="font-headline text-2xl text-on-surface"
-                id="section-artikel"
-              >
+              <h2 class="font-headline text-2xl text-on-surface" id="section-artikel">
                 Artikel Terbaru
               </h2>
             </div>
-            <a
-              class="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
-              href="artikel.html"
-            >
+            <a class="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1" href="artikel.html">
               Lihat semua
-              <span class="material-symbols-outlined text-[16px]"
-                >arrow_forward</span
-              >
+              <span class="material-symbols-outlined text-[16px]">
+                arrow_forward
+              </span>
             </a>
           </div>
           <!-- 3 Article Cards Grid -->
-          <div
-            class="grid grid-cols-1 md:grid-cols-3 gap-4"
-            data-artikel-pilihan=""
-            data-limit="3"
-          ></div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4" data-artikel-pilihan="" data-limit="3">
+          </div>
         </section>
         <!-- 6. Panel Butuh Bantuan Cepat & Ruang Privasi -->
-        <section
-          class="w-full bg-surface-container-high rounded-2xl p-5 md:p-6 flex flex-col md:flex-row items-center justify-between gap-4 shadow-sm border border-surface-container-highest"
-        >
+        <section class="w-full bg-surface-container-high rounded-2xl p-5 md:p-6 flex flex-col md:flex-row items-center justify-between gap-4 shadow-sm border border-surface-container-highest">
           <div class="flex items-center gap-4 w-full md:w-auto">
-            <div
-              class="w-12 h-12 rounded-full bg-secondary-container/60 flex items-center justify-center shrink-0"
-            >
-              <span class="material-symbols-outlined text-secondary text-[24px]"
-                >support_agent</span
-              >
+            <div class="w-12 h-12 rounded-full bg-secondary-container/60 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-secondary text-[24px]">
+                support_agent
+              </span>
             </div>
             <div>
-              <h3
-                class="font-headline text-lg md:text-xl text-on-surface font-bold leading-tight"
-              >
+              <h3 class="font-headline text-lg md:text-xl text-on-surface font-bold leading-tight">
                 Butuh Teman Cerita atau Bantuan Cepat?
               </h3>
               <p class="text-xs md:text-sm text-on-surface-variant mt-0.5">
                 Konseling ramah remaja, 100% rahasia, tanpa menghakimi, dan
-                gratis.
+                                gratis.
               </p>
             </div>
           </div>
           <div class="flex items-center gap-3 w-full md:w-auto shrink-0">
-            <a
-              class="flex-1 md:flex-initial min-h-[40px] px-5 py-2 rounded-full bg-secondary text-on-secondary text-xs font-bold inline-flex items-center justify-center gap-2 hover:opacity-95 shadow-sm active:scale-98 transition-all"
-              href="konsultasi.html"
-            >
-              <span class="material-symbols-outlined text-[18px]">chat</span>
-              <span>Tanya Anonim</span>
+            <a class="flex-1 md:flex-initial min-h-[40px] px-5 py-2 rounded-full bg-secondary text-on-secondary text-xs font-bold inline-flex items-center justify-center gap-2 hover:opacity-95 shadow-sm active:scale-98 transition-all" href="konsultasi.html">
+              <span class="material-symbols-outlined text-[18px]">
+                chat
+              </span>
+              <span>
+                Tanya Anonim
+              </span>
             </a>
-            <a
-              class="min-h-[40px] px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface text-xs font-bold inline-flex items-center justify-center gap-1.5 hover:bg-surface-container transition-all border border-surface-container"
-              href="tel:119,8"
-              title="Hotline Darurat Kemenkes"
-            >
-              <span class="material-symbols-outlined text-[18px] text-error"
-                >call</span
-              >
-              <span>Hotline 119 ext 8</span>
+            <a class="min-h-[40px] px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface text-xs font-bold inline-flex items-center justify-center gap-1.5 hover:bg-surface-container transition-all border border-surface-container" href="tel:119,8" title="Hotline Darurat Kemenkes">
+              <span class="material-symbols-outlined text-[18px] text-error">
+                call
+              </span>
+              <span>
+                Hotline 119 ext 8
+              </span>
             </a>
           </div>
         </section>
       </div>
       <script>
-        // Mini interactive state management
+// Mini interactive state management
         let currentWater = 4;
         const myths = [
           {
@@ -689,6 +525,7 @@
         }
       </script>
     </main>
-    <div id="app-nav"></div>
+    <div id="app-nav">
+    </div>
   </body>
 </html>
