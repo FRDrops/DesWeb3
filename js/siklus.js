@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - siklus.js
-   Tracker haid di remaja-putri.html. Semua perkiraan dihitung
-   dari tanggal mulai haid terakhir, panjang siklus, dan lama haid
-   yang diisi pengguna. Data hanya disimpan di localStorage
-   perangkat ini (kunci "gms-siklus" & "gms-siklus-log").
-   ============================================================ */
+
 (function () {
   'use strict';
 

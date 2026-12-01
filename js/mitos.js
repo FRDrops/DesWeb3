@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - mitos.js
-   Data & tampilan "Mitos atau Fakta?".
-   Pakai: <div data-mitos data-jalur="putri" data-awal="2"></div>
-   Tombol "Tampilkan ... lainnya" menghitung sisa mitos yang
-   benar-benar ada untuk jalur tersebut.
-   ============================================================ */
+
 (function () {
   'use strict';
 

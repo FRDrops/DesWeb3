@@ -1,68 +1,31 @@
 <!DOCTYPE html>
-<!--
-  ============================================================
-  GARDA MUDA SEHAT (GMS) - Dokumentasi proyek (pengganti README.md)
-
-  STRUKTUR PROYEK (hanya .html, .css, .js + aset gambar lama)
-    index.html              Beranda: topik, cek harian, mitos, artikel terbaru
-    artikel.html            Daftar artikel: sorotan, filter, pencarian (?q=)
-    baca.html               Halaman baca artikel (?slug=)
-    konsultasi.html         Tanya Anonim (catatan di perangkat) + FAQ
-    faskes.html             Daftar faskes + peta Google Maps
-    remaja-putri.html       Topik putri + tracker haid
-    remaja-putra.html       Topik putra + tracker kebiasaan
-    semua-remaja.html       Topik umum + cek harian + kuis
-    tentang.html, kontak.html, kebijakan-privasi.html,
-    syarat-ketentuan.html, 404.html
-    css/style.css           Satu-satunya stylesheet + dokumentasi desain
-    js/layout.js            Header, navigasi, footer, Quick Exit, helper GMS
-    js/artikel-data.js      Satu-satunya sumber data artikel
-    js/artikel.js           Kartu artikel, sorotan, filter, pencarian
-    js/baca.js              Render isi artikel
-    js/cek-harian.js        Komponen cek harian (tidur, air, mood)
-    js/mitos.js             Data & tampilan mitos-fakta
-    js/kuis.js              Kuis semua-remaja
-    js/siklus.js            Tracker haid
-    js/habit.js             Tracker kebiasaan putra
-    js/konsultasi.js        Tab, form, dan catatan Tanya Anonim
-    js/faskes-data.js       Data faskes (DATA CONTOH, belum terverifikasi)
-    js/faskes.js            Filter, lokasi, radius, peta faskes
-    img/                    Logo & maskot Kasa (aset lama, dipakai ulang)
-
-  CARA MENJALANKAN
-    Buka index.html langsung di browser. Tidak perlu instalasi atau
-    build. Fitur lokasi & tombol salin bekerja penuh bila situs
-    dibuka lewat https:// atau http://localhost (mis. ekstensi
-    "Live Server" di editor), karena browser membatasi fitur itu
-    pada file:// di beberapa perangkat.
-
-  SEBELUM RILIS
-    - Ganti tautan canonical/og:url relatif dengan domain resmi.
-    - Isi field "tinjauan" artikel hanya setelah ada peninjau nyata.
-    - Ganti js/faskes-data.js dengan data faskes resmi.
-  ============================================================
--->
 <html lang="id">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Garda Muda Sehat | Informasi Kesehatan Remaja</title>
-  <meta name="description" content="Garda Muda Sehat: informasi kesehatan remaja 12-21 tahun seputar pubertas, haid, kesehatan mental, gizi, dan faskes ramah remaja.">
+  <meta name="description"
+    content="Garda Muda Sehat: informasi kesehatan remaja 12-21 tahun seputar pubertas, haid, kesehatan mental, gizi, dan faskes ramah remaja.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="index.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Garda Muda Sehat">
   <meta property="og:locale" content="id_ID">
   <meta property="og:title" content="Garda Muda Sehat | Informasi Kesehatan Remaja">
-  <meta property="og:description" content="Informasi kesehatan remaja seputar pubertas, haid, kesehatan mental, gizi, dan faskes ramah remaja.">
+  <meta property="og:description"
+    content="Informasi kesehatan remaja seputar pubertas, haid, kesehatan mental, gizi, dan faskes ramah remaja.">
   <meta property="og:url" content="index.html">
   <meta property="og:image" content="img/gms-logo.png">
   <meta name="theme-color" content="#fff8f5">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23004acf'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff8f5'/%3E%3C/svg%3E">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23004acf'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff8f5'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;icon_names=accessibility_new,add,arrow_back,arrow_forward,article,battery_2_bar,battery_5_bar,battery_full,bedtime,calendar_month,call,cancel,check_circle,checklist,clean_hands,content_copy,delete,delete_forever,directions,directions_run,diversity_3,edit_calendar,edit_note,emergency,error,exercise,expand_more,face,female,healing,help,home,info,lightbulb,local_hospital,location_off,location_on,logout,map,menu_book,military_tech,monitor_heart,more_horiz,my_location,pending,psychology,quiz,radio_button_unchecked,record_voice_over,remove,replay,restaurant,save,school,search,search_off,self_improvement,sentiment_neutral,sentiment_stressed,sentiment_very_satisfied,shield_lock,shower,spa,swap_horiz,task_alt,water_drop&amp;display=block">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;icon_names=accessibility_new,add,arrow_back,arrow_forward,article,battery_2_bar,battery_5_bar,battery_full,bedtime,calendar_month,call,cancel,check_circle,checklist,clean_hands,content_copy,delete,delete_forever,directions,directions_run,diversity_3,edit_calendar,edit_note,emergency,error,exercise,expand_more,face,female,healing,help,home,info,lightbulb,local_hospital,location_off,location_on,logout,map,menu_book,military_tech,monitor_heart,more_horiz,my_location,pending,psychology,quiz,radio_button_unchecked,record_voice_over,remove,replay,restaurant,save,school,search,search_off,self_improvement,sentiment_neutral,sentiment_stressed,sentiment_very_satisfied,shield_lock,shower,spa,swap_horiz,task_alt,water_drop&amp;display=block">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/layout.js" defer></script>
   <script src="js/artikel-data.js" defer></script>
@@ -70,6 +33,7 @@
   <script src="js/cek-harian.js" defer></script>
   <script src="js/mitos.js" defer></script>
 </head>
+
 <body data-page="beranda">
   <div id="app-header"></div>
 
@@ -79,20 +43,25 @@
       <section class="hero" aria-labelledby="judul-hero">
         <div class="hero__text">
           <h1 id="judul-hero">Kenali dirimu, <span class="text-blue">jaga sehatmu.</span></h1>
-          <p class="lead">Baca informasi kesehatan remaja dengan bahasa santai, tulis pertanyaan tanpa nama, dan cari faskes yang ramah remaja.</p>
+          <p class="lead">Baca informasi kesehatan remaja dengan bahasa santai, tulis pertanyaan tanpa nama, dan cari
+            faskes yang ramah remaja.</p>
           <form class="search" action="artikel.html" method="get" role="search">
             <label for="search-topics" class="visually-hidden">Cari artikel kesehatan remaja</label>
             <span class="ms" aria-hidden="true">search</span>
-            <input class="input" id="search-topics" name="q" type="search" placeholder="Cari: haid, jerawat, stres..." autocomplete="off">
+            <input class="input" id="search-topics" name="q" type="search" placeholder="Cari: haid, jerawat, stres..."
+              autocomplete="off">
             <button class="btn btn-primary" type="submit">Cari</button>
           </form>
           <div class="row">
-            <a class="btn btn-primary" href="konsultasi.html"><span class="ms" aria-hidden="true">edit_note</span>Tanya Anonim</a>
-            <a class="btn btn-outline" href="faskes.html"><span class="ms" aria-hidden="true">location_on</span>Cari Faskes</a>
+            <a class="btn btn-primary" href="konsultasi.html"><span class="ms" aria-hidden="true">edit_note</span>Tanya
+              Anonim</a>
+            <a class="btn btn-outline" href="faskes.html"><span class="ms" aria-hidden="true">location_on</span>Cari
+              Faskes</a>
           </div>
         </div>
         <div class="hero__mascot">
-          <img src="img/kasa-netral.png" alt="Kasa, maskot Garda Muda Sehat berbentuk plester yang tersenyum" width="240" height="240" fetchpriority="high">
+          <img src="img/kasa-netral.png" alt="Kasa, maskot Garda Muda Sehat berbentuk plester yang tersenyum"
+            width="240" height="240" fetchpriority="high">
         </div>
       </section>
 
@@ -133,7 +102,8 @@
 
       <div class="split">
         <section class="card" aria-labelledby="judul-cek">
-          <h2 id="judul-cek" class="card-title"><span class="ms text-blue" aria-hidden="true">monitor_heart</span>Cek harian</h2>
+          <h2 id="judul-cek" class="card-title"><span class="ms text-blue" aria-hidden="true">monitor_heart</span>Cek
+            harian</h2>
           <p class="muted card-note">Isian disimpan hanya di browser perangkat ini dan bisa kamu hapus kapan saja.</p>
           <div data-cek-harian data-kasa="img/kasa-netral.png"></div>
         </section>
@@ -141,7 +111,8 @@
         <aside class="stack" aria-label="Bantuan">
           <div class="card card--pink stack-sm">
             <h2 class="card-title"><span class="ms" aria-hidden="true">edit_note</span>Ada yang bikin bingung?</h2>
-            <p>Tulis pertanyaanmu tanpa nama. Catatannya tersimpan di perangkatmu dan bisa kamu bawa ke guru BK, orang tua, atau puskesmas.</p>
+            <p>Tulis pertanyaanmu tanpa nama. Catatannya tersimpan di perangkatmu dan bisa kamu bawa ke guru BK, orang
+              tua, atau puskesmas.</p>
             <a class="btn btn-pink" href="konsultasi.html">Tulis pertanyaan</a>
           </div>
           <div class="card stack-sm">
@@ -151,7 +122,8 @@
               <a class="btn btn-danger" href="tel:112"><span class="ms" aria-hidden="true">call</span>112</a>
               <a class="btn btn-outline" href="tel:119"><span class="ms" aria-hidden="true">call</span>119</a>
             </div>
-            <p class="small muted">112: layanan darurat terpadu. 119: gawat darurat medis/ambulans. Ketersediaan bisa berbeda per daerah.</p>
+            <p class="small muted">112: layanan darurat terpadu. 119: gawat darurat medis/ambulans. Ketersediaan bisa
+              berbeda per daerah.</p>
           </div>
         </aside>
       </div>
@@ -179,4 +151,5 @@
 
   <div id="app-footer"></div>
 </body>
+
 </html>

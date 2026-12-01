@@ -1,8 +1,4 @@
-/* ============================================================
-   GMS - privasi.js
-   Tombol "Hapus semua data" di kebijakan-privasi.html.
-   Menghapus semua kunci localStorage berawalan "gms-".
-   ============================================================ */
+
 (function () {
   'use strict';
 

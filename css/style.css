@@ -1559,6 +1559,41 @@ fieldset {
   flex: 1 1 10rem;
 }
 
+.tips-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: tip;
+}
+
+.tips-list li {
+  counter-increment: tip;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid rgba(151, 65, 97, 0.35);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+}
+
+.tips-list li::before {
+  content: counter(tip);
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: var(--c-pink);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
 .map-box {
   display: grid;
   place-items: center;
