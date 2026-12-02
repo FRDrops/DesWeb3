@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - faskes.js
-   Daftar faskes (js/faskes-data.js) dengan filter, pencarian,
-   jarak dari lokasi pengguna (opsional, tidak disimpan), radius,
-   status buka menurut jadwal, detail, dan peta Google Maps yang
-   dimuat hanya bila pengguna memintanya.
-   ============================================================ */
+
 (function () {
   'use strict';
 
@@ -88,27 +82,27 @@
     var jarak = state.pos ? '<span class="f-card__dist">&plusmn; ' + f.jarak.toFixed(1).replace('.', ',') + ' km<br><span class="muted small">garis lurus</span></span>' : '';
     return '<article class="card f-card" data-id="' + f.id + '">' +
       '<div class="f-card__top"><div class="stack-sm">' +
-        '<div class="row">' +
-          '<span class="badge badge--blue">' + JENIS[f.jenis] + '</span>' +
-          (f.terverifikasi ? '' : '<span class="badge badge--amber"><span class="ms" aria-hidden="true">pending</span>Data contoh, belum terverifikasi</span>') +
-        '</div>' +
-        '<h3>' + G.esc(f.nama) + '</h3>' +
-        '<p class="muted small">' + G.esc(f.area) + '</p>' +
+      '<div class="row">' +
+      '<span class="badge badge--blue">' + JENIS[f.jenis] + '</span>' +
+      (f.terverifikasi ? '' : '<span class="badge badge--amber"><span class="ms" aria-hidden="true">pending</span>Data contoh, belum terverifikasi</span>') +
+      '</div>' +
+      '<h3>' + G.esc(f.nama) + '</h3>' +
+      '<p class="muted small">' + G.esc(f.area) + '</p>' +
       '</div>' + jarak + '</div>' +
       '<dl>' +
-        '<dt>Jadwal</dt><dd>' + teksJadwal(f) + ' <span class="badge ' + (buka ? 'badge--green' : '') + '">' + (buka ? 'Buka sekarang' : 'Tutup sekarang') + '</span><br><span class="small muted">menurut jadwal contoh</span></dd>' +
-        '<dt>Layanan</dt><dd>' + f.layanan.map(function (l) { return LAYANAN[l]; }).join(', ') + ' <span class="small muted">(perlu konfirmasi)</span></dd>' +
+      '<dt>Jadwal</dt><dd>' + teksJadwal(f) + ' <span class="badge ' + (buka ? 'badge--green' : '') + '">' + (buka ? 'Buka sekarang' : 'Tutup sekarang') + '</span><br><span class="small muted">menurut jadwal contoh</span></dd>' +
+      '<dt>Layanan</dt><dd>' + f.layanan.map(function (l) { return LAYANAN[l]; }).join(', ') + ' <span class="small muted">(perlu konfirmasi)</span></dd>' +
       '</dl>' +
       '<div class="row">' +
-        '<a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=' + tujuan + '" target="_blank" rel="noopener noreferrer">' +
-          '<span class="ms" aria-hidden="true">directions</span>Petunjuk arah<span class="visually-hidden"> ke ' + G.esc(f.nama) + ' di Google Maps (tab baru)</span></a>' +
-        '<button type="button" class="btn btn-outline" data-map="' + G.esc(f.nama + ', ' + f.area) + '"><span class="ms" aria-hidden="true">map</span>Lihat di peta</button>' +
-        '<button type="button" class="btn btn-outline" aria-expanded="false" aria-controls="detail-' + f.id + '" data-toggle><span class="ms" aria-hidden="true">info</span>Detail</button>' +
+      '<a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=' + tujuan + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="ms" aria-hidden="true">directions</span>Petunjuk arah<span class="visually-hidden"> ke ' + G.esc(f.nama) + ' di Google Maps (tab baru)</span></a>' +
+      '<button type="button" class="btn btn-outline" data-map="' + G.esc(f.nama + ', ' + f.area) + '"><span class="ms" aria-hidden="true">map</span>Lihat di peta</button>' +
+      '<button type="button" class="btn btn-outline" aria-expanded="false" aria-controls="detail-' + f.id + '" data-toggle><span class="ms" aria-hidden="true">info</span>Detail</button>' +
       '</div>' +
       '<div class="card card--soft" id="detail-' + f.id + '" hidden>' +
-        '<h4>Sebelum berkunjung</h4><ul>' + f.syarat.map(function (s) { return '<li>' + G.esc(s) + '</li>'; }).join('') + '</ul>' +
+      '<h4>Sebelum berkunjung</h4><ul>' + f.syarat.map(function (s) { return '<li>' + G.esc(s) + '</li>'; }).join('') + '</ul>' +
       '</div>' +
-    '</article>';
+      '</article>';
   }
 
   function render() {

@@ -1,9 +1,4 @@
-/* ============================================================
-   GMS - kuis.js
-   Kuis 5 soal di semua-remaja.html. Jawaban benar baru terlihat
-   setelah pengguna memilih. Skor terbaik & lencana disimpan di
-   localStorage perangkat ini (kunci "gms-kuis").
-   ============================================================ */
+
 (function () {
   'use strict';
 

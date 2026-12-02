@@ -1,22 +1,4 @@
-/* ============================================================
-   GMS - artikel-data.js
-   SATU-SATUNYA sumber data artikel. Beranda, halaman artikel,
-   halaman topik, dan baca.html membaca daftar ini.
 
-   Menambah artikel : salin satu blok { ... }, ubah isinya.
-   Menghapus artikel: hapus blok { ... } artikel itu.
-
-   Field:
-     slug      nama unik tanpa spasi (baca.html?slug=...)
-     kategori  gizi | mental | putra | reproduksi | kulit | tidur
-     jalur     halaman topik: "putri" | "putra" | "semua"
-     unggulan  true = tampil sebagai sorotan di artikel.html (pakai satu saja)
-     tanggal   format YYYY-MM-DD
-     ikon      nama ikon Material Symbols untuk sampul
-     isi       HTML isi artikel (<p>, <h2>, <ul><li>)
-     tinjauan  null = belum ditinjau. Isi { nama, peran, tanggal }
-               HANYA bila sudah ada peninjau nyata yang menyetujui.
-   ============================================================ */
 var ARTIKEL = [
   {
     slug: "mood-swing-hormon",

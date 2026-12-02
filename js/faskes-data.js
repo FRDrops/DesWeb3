@@ -1,20 +1,4 @@
-/* ============================================================
-   GMS - faskes-data.js
-   Data faskes untuk faskes.html.
 
-   PENTING: seluruh data di bawah adalah DATA CONTOH dan BELUM
-   TERVERIFIKASI. Nama mengacu pada wilayah nyata, tetapi jadwal,
-   layanan PKPR, dan konseling belum dikonfirmasi ke faskes.
-   Koordinat = perkiraan pusat wilayah, bukan alamat persis.
-   Ganti dengan data resmi (mis. dari Dinas Kesehatan setempat)
-   lalu ubah "terverifikasi" menjadi true per entri.
-
-   Field:
-     id, nama, jenis (pkpr | rs), area, lat, lng
-     layanan  daftar layanan: "pkpr" | "konseling" | "gizi" | "reproduksi" | "jiwa" | "ugd"
-     jadwal   [{ hari: [1..7] (1 = Senin), buka: "HH:MM", tutup: "HH:MM" }]
-     syarat   daftar catatan kunjungan
-   ============================================================ */
 var FASKES = [
   {
     id: 'pkm-setiabudi',

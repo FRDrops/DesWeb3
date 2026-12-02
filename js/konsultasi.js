@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - konsultasi.js
-   Tanya Anonim versi tanpa server: pertanyaan disimpan sebagai
-   catatan di localStorage perangkat ini (kunci "gms-tanya") dan
-   TIDAK dikirim ke siapa pun. Pengguna bisa menyalin catatan untuk
-   dibawa ke guru BK, puskesmas, atau orang dewasa tepercaya.
-   ============================================================ */
+
 (function () {
   'use strict';
 

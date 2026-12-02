@@ -1,8 +1,4 @@
-/* ============================================================
-   GMS - baca.js
-   Menampilkan satu artikel berdasarkan ?slug= dari ARTIKEL.
-   Dimuat setelah artikel-data.js dan artikel.js.
-   ============================================================ */
+
 (function () {
   'use strict';
 
@@ -42,17 +38,17 @@
 
   wrap.innerHTML =
     '<header class="stack">' +
-      '<div class="row"><span class="badge badge--' + k.tone + '">' + G.esc(k.label) + '</span>' +
-      '<span class="muted small">' + art.menit + ' mnt baca &middot; <time datetime="' + art.tanggal + '">' + tgl + '</time></span></div>' +
-      '<h1>' + G.esc(art.judul) + '</h1>' +
-      '<p class="lead">' + G.esc(art.ringkasan) + '</p>' +
-      '<div>' + tinjauan + '</div>' +
+    '<div class="row"><span class="badge badge--' + k.tone + '">' + G.esc(k.label) + '</span>' +
+    '<span class="muted small">' + art.menit + ' mnt baca &middot; <time datetime="' + art.tanggal + '">' + tgl + '</time></span></div>' +
+    '<h1>' + G.esc(art.judul) + '</h1>' +
+    '<p class="lead">' + G.esc(art.ringkasan) + '</p>' +
+    '<div>' + tinjauan + '</div>' +
     '</header>' +
     '<div class="prose">' + art.isi + '</div>' +
     '<aside class="card card--blue" aria-label="Ringkasan">' +
-      '<h2 class="card-title"><span class="ms" aria-hidden="true">lightbulb</span>Intinya</h2>' +
-      '<p>' + G.esc(art.intinya) + '</p>' +
+    '<h2 class="card-title"><span class="ms" aria-hidden="true">lightbulb</span>Intinya</h2>' +
+    '<p>' + G.esc(art.intinya) + '</p>' +
     '</aside>' +
     '<p class="muted small">Informasi ini untuk edukasi umum dan bukan pengganti pemeriksaan tenaga kesehatan. ' +
-      'Rujukan klinis untuk artikel ini belum dicantumkan dan akan ditambahkan setelah proses tinjauan.</p>';
+    'Rujukan klinis untuk artikel ini belum dicantumkan dan akan ditambahkan setelah proses tinjauan.</p>';
 })();

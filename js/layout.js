@@ -1,17 +1,4 @@
-/* ============================================================
-   GMS - layout.js
-   Satu sumber untuk header, navigasi, footer, Quick Exit, dan
-   helper kecil bersama (window.GMS).
 
-   Pakai di setiap halaman:
-     <body data-page="beranda|artikel|konsultasi|faskes|info">
-       <div id="app-header"></div>
-       <main id="main" class="page"> ... </main>
-       <div id="app-footer"></div>
-
-   Navigasi dirender SEKALI di dalam header. CSS menampilkannya
-   sebagai bottom nav (< 1024px) atau nav horizontal (>= 1024px).
-   ============================================================ */
 (function () {
   'use strict';
 
@@ -148,26 +135,29 @@
     return '' +
       '<a class="skip-link" href="#main">Lewati ke konten utama</a>' +
       '<header class="site-header">' +
-        '<div class="container site-header__inner">' +
-          '<a href="index.html" class="brand" aria-label="Garda Muda Sehat, ke Beranda">' +
-            '<img src="' + LOGO_SRC + '" alt="" width="36" height="36" fetchpriority="high">' +
-            '<span class="brand__name">Garda Muda Sehat</span>' +
-          '</a>' +
-          navHTML() +
-          '<div class="header-actions">' +
-            '<a href="kontak.html#darurat" class="icon-btn icon-btn--danger" aria-label="Nomor darurat 112 dan 119">' +
-              '<span class="ms ms-fill" aria-hidden="true">emergency</span><span class="lbl">Darurat</span>' +
-            '</a>' +
-            '<a href="index.html#topik" class="icon-btn" aria-label="Ganti topik">' +
-              '<span class="ms" aria-hidden="true">swap_horiz</span><span class="lbl">Topik</span>' +
-            '</a>' +
-            '<a href="' + QUICK_EXIT_URL + '" id="quick-exit" class="icon-btn quick-exit" ' +
-              'aria-label="Keluar cepat dari situs ini. Pintasan: tekan Esc dua kali" aria-keyshortcuts="Escape Escape">' +
-              '<span class="ms" aria-hidden="true">logout</span>' +
-              '<span class="lbl">Keluar cepat</span><kbd aria-hidden="true">(Esc 2x)</kbd>' +
-            '</a>' +
-          '</div>' +
-        '</div>' +
+      '<div class="container site-header__inner">' +
+      '<a href="index.html" class="brand" aria-label="Garda Muda Sehat, ke Beranda">' +
+      '<img src="' + LOGO_SRC + '" alt="" width="36" height="36" fetchpriority="high">' +
+      '<span class="brand__text">' +
+      '<span class="brand__name">GMS</span>' +
+      '<span class="brand__sub">Garda Muda Sehat</span>' +
+      '</span>' +
+      '</a>' +
+      navHTML() +
+      '<div class="header-actions">' +
+      '<a href="kontak.html#darurat" class="icon-btn icon-btn--danger" aria-label="Nomor darurat 112 dan 119">' +
+      '<span class="ms ms-fill" aria-hidden="true">emergency</span><span class="lbl">Darurat</span>' +
+      '</a>' +
+      '<a href="index.html#topik" class="icon-btn" aria-label="Ganti topik">' +
+      '<span class="ms" aria-hidden="true">swap_horiz</span><span class="lbl">Topik</span>' +
+      '</a>' +
+      '<a href="' + QUICK_EXIT_URL + '" id="quick-exit" class="icon-btn quick-exit" ' +
+      'aria-label="Keluar cepat dari situs ini. Pintasan: tekan Esc dua kali" aria-keyshortcuts="Escape Escape">' +
+      '<span class="ms" aria-hidden="true">logout</span>' +
+      '<span class="lbl">Keluar cepat</span><kbd aria-hidden="true">(Esc 2x)</kbd>' +
+      '</a>' +
+      '</div>' +
+      '</div>' +
       '</header>';
   }
 
@@ -180,19 +170,19 @@
     }).join('');
     return '' +
       '<footer class="site-footer">' +
-        '<div class="container">' +
-          '<div class="site-footer__grid">' +
-            '<div class="stack-sm">' +
-              '<h2>Garda Muda Sehat</h2>' +
-              '<p>Situs edukasi kesehatan untuk remaja 12-21 tahun. Informasi di sini bersifat umum dan bukan pengganti pemeriksaan tenaga kesehatan.</p>' +
-              '<p>Keadaan darurat: hubungi <a href="tel:112"><strong>112</strong></a> atau <a href="tel:119"><strong>119</strong></a>.</p>' +
-            '</div>' +
-            '<div><h2>Jelajahi</h2><ul>' + nav + '</ul></div>' +
-            '<div><h2>Informasi</h2><ul>' + links + '</ul></div>' +
-          '</div>' +
-          '<p class="site-footer__note small">Konten artikel belum ditinjau tenaga kesehatan. ' +
-            'Tekan <kbd>Esc</kbd> dua kali kapan saja untuk keluar cepat.</p>' +
-        '</div>' +
+      '<div class="container">' +
+      '<div class="site-footer__grid">' +
+      '<div class="stack-sm">' +
+      '<h2>Garda Muda Sehat</h2>' +
+      '<p>Situs edukasi kesehatan untuk remaja 12-21 tahun. Informasi di sini bersifat umum dan bukan pengganti pemeriksaan tenaga kesehatan.</p>' +
+      '<p>Keadaan darurat: hubungi <a href="tel:112"><strong>112</strong></a> atau <a href="tel:119"><strong>119</strong></a>.</p>' +
+      '</div>' +
+      '<div><h2>Jelajahi</h2><ul>' + nav + '</ul></div>' +
+      '<div><h2>Informasi</h2><ul>' + links + '</ul></div>' +
+      '</div>' +
+      '<p class="site-footer__note small">Konten artikel belum ditinjau tenaga kesehatan. ' +
+      'Tekan <kbd>Esc</kbd> dua kali kapan saja untuk keluar cepat.</p>' +
+      '</div>' +
       '</footer>';
   }
 

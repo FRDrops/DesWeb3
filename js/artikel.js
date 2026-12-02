@@ -1,16 +1,4 @@
-/* ============================================================
-   GMS - artikel.js
-   Merender kartu artikel dari ARTIKEL (js/artikel-data.js).
 
-   1) Kontainer pilihan (beranda, topik, baca):
-        <div data-artikel-pilihan data-jalur="putri" data-limit="3"></div>
-        data-jalur   putri | putra | semua (kosong = semua artikel)
-        data-limit   jumlah kartu (default 3)
-        data-kecuali "url" = kecualikan artikel ?slug= yang sedang dibaca
-   2) Halaman daftar (artikel.html): #article-featured, #article-grid,
-      chip .category-chip, #article-search-input (?q= ikut terbaca),
-      #article-count, #no-articles-state, #reset-filter-btn.
-   ============================================================ */
 (function () {
   "use strict";
 
@@ -209,8 +197,8 @@
       cat === "all"
         ? ARTIKEL.length
         : ARTIKEL.filter(function (a) {
-            return a.kategori === cat;
-          }).length;
+          return a.kategori === cat;
+        }).length;
     chip.insertAdjacentHTML(
       "beforeend",
       ' <span class="count">(' + n + ")</span>",

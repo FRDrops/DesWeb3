@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - habit.js
-   Tracker kebiasaan di remaja-putra.html. Checklist, target air,
-   progres, kalender minggu ini, dan hari berturut-turut dihitung
-   dari isian pengguna yang disimpan di localStorage perangkat ini
-   (kunci "gms-habit").
-   ============================================================ */
+
 (function () {
   'use strict';
 

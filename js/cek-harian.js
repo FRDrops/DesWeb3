@@ -1,10 +1,4 @@
-/* ============================================================
-   GMS - cek-harian.js
-   Komponen "Cek Harian" (tidur, air, suasana hati) untuk
-   <div data-cek-harian data-kasa="img/kasa-netral.png"></div>.
-   Isian hari ini disimpan di localStorage perangkat ini
-   (kunci "gms-cek-harian") dan bisa dihapus pengguna.
-   ============================================================ */
+
 (function () {
   'use strict';
 
@@ -49,35 +43,35 @@
     var kasa = root.getAttribute('data-kasa') || 'img/kasa-netral.png';
     root.innerHTML =
       '<div class="stack">' +
-        '<div class="field">' +
-          '<label for="' + id + '-sleep">Tidur semalam: <output id="' + id + '-sleep-out" class="text-blue"></output></label>' +
-          '<input id="' + id + '-sleep" class="range" type="range" min="3" max="12" step="0.5" aria-describedby="' + id + '-sleep-hint">' +
-          '<p class="hint" id="' + id + '-sleep-hint">Remaja umumnya butuh sekitar 8-10 jam tidur.</p>' +
-        '</div>' +
-        '<div class="row-between">' +
-          '<span class="label" id="' + id + '-water-lbl"><strong>Air putih hari ini</strong> <span class="muted small">(gelas)</span></span>' +
-          '<div class="stepper" role="group" aria-labelledby="' + id + '-water-lbl">' +
-            '<button type="button" data-step="-1" aria-label="Kurangi satu gelas"><span class="ms" aria-hidden="true">remove</span></button>' +
-            '<output aria-live="polite" data-water></output>' +
-            '<button type="button" data-step="1" aria-label="Tambah satu gelas"><span class="ms" aria-hidden="true">add</span></button>' +
-          '</div>' +
-        '</div>' +
-        '<fieldset><legend>Suasana hatimu hari ini</legend>' +
-          '<div class="chips" data-moods>' +
-            MOODS.map(function (m) {
-              return '<button type="button" class="chip" data-value="' + m.v + '" aria-pressed="false">' +
-                '<span class="ms" aria-hidden="true">' + m.icon + '</span>' + m.label + '</button>';
-            }).join('') +
-          '</div>' +
-        '</fieldset>' +
-        '<div class="kasa-say">' +
-          '<img src="' + kasa + '" alt="" width="56" height="56" loading="lazy" decoding="async">' +
-          '<p aria-live="polite" data-saran></p>' +
-        '</div>' +
-        '<div class="row-between">' +
-          '<p class="status" role="status" data-status></p>' +
-          '<button type="button" class="btn btn-outline" data-reset><span class="ms" aria-hidden="true">delete</span>Hapus isian hari ini</button>' +
-        '</div>' +
+      '<div class="field">' +
+      '<label for="' + id + '-sleep">Tidur semalam: <output id="' + id + '-sleep-out" class="text-blue"></output></label>' +
+      '<input id="' + id + '-sleep" class="range" type="range" min="3" max="12" step="0.5" aria-describedby="' + id + '-sleep-hint">' +
+      '<p class="hint" id="' + id + '-sleep-hint">Remaja umumnya butuh sekitar 8-10 jam tidur.</p>' +
+      '</div>' +
+      '<div class="row-between">' +
+      '<span class="label" id="' + id + '-water-lbl"><strong>Air putih hari ini</strong> <span class="muted small">(gelas)</span></span>' +
+      '<div class="stepper" role="group" aria-labelledby="' + id + '-water-lbl">' +
+      '<button type="button" data-step="-1" aria-label="Kurangi satu gelas"><span class="ms" aria-hidden="true">remove</span></button>' +
+      '<output aria-live="polite" data-water></output>' +
+      '<button type="button" data-step="1" aria-label="Tambah satu gelas"><span class="ms" aria-hidden="true">add</span></button>' +
+      '</div>' +
+      '</div>' +
+      '<fieldset><legend>Suasana hatimu hari ini</legend>' +
+      '<div class="chips" data-moods>' +
+      MOODS.map(function (m) {
+        return '<button type="button" class="chip" data-value="' + m.v + '" aria-pressed="false">' +
+          '<span class="ms" aria-hidden="true">' + m.icon + '</span>' + m.label + '</button>';
+      }).join('') +
+      '</div>' +
+      '</fieldset>' +
+      '<div class="kasa-say">' +
+      '<img src="' + kasa + '" alt="" width="56" height="56" loading="lazy" decoding="async">' +
+      '<p aria-live="polite" data-saran></p>' +
+      '</div>' +
+      '<div class="row-between">' +
+      '<p class="status" role="status" data-status></p>' +
+      '<button type="button" class="btn btn-outline" data-reset><span class="ms" aria-hidden="true">delete</span>Hapus isian hari ini</button>' +
+      '</div>' +
       '</div>';
 
     var s = load();
