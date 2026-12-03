@@ -39,6 +39,10 @@
   var desc = document.querySelector('meta[name="description"]');
   if (desc) desc.setAttribute('content', art.ringkasan);
 
+  var foto = art.gambar
+    ? '<figure class="article-cover"><img src="' + G.esc(art.gambar) + '" alt="' + G.esc(art.altGambar || art.judul) + '" decoding="async"></figure>'
+    : '';
+
   wrap.innerHTML =
     '<header class="stack">' +
     '<div class="row"><span class="badge badge--' + k.tone + '">' + G.esc(k.label) + '</span>' +
@@ -47,6 +51,7 @@
     '<p class="lead">' + G.esc(art.ringkasan) + '</p>' +
     '<div>' + sumberBadge + '</div>' +
     '</header>' +
+    foto +
     '<div class="prose">' + art.isi + '</div>' +
     '<aside class="card card--blue" aria-label="Ringkasan">' +
     '<h2 class="card-title"><span class="ms" aria-hidden="true">lightbulb</span>Intinya</h2>' +

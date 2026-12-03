@@ -25,6 +25,17 @@
   }
 
   function cover(a, size) {
+    if (a.gambar) {
+      return (
+        '<div class="a-cover a-cover--photo">' +
+        '<img src="' +
+        esc(a.gambar) +
+        '" alt="' +
+        esc(a.altGambar || a.judul) +
+        '" loading="lazy" decoding="async">' +
+        "</div>"
+      );
+    }
     return (
       '<div class="a-cover tone-' +
       kategori(a).tone +
