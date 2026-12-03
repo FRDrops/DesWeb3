@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var LOGO_SRC = 'img/gms-logo.png';
+  var LOGO_SRC = 'img/plasterin-logo.png';
   var QUICK_EXIT_URL = 'https://www.google.com/search?q=cuaca+hari+ini';
   var ESC_WINDOW_MS = 800;
 
@@ -14,7 +14,7 @@
   ];
 
   var FOOTER_LINKS = [
-    { label: 'Tentang GMS', href: 'tentang.html' },
+    { label: 'Tentang Plasterine', href: 'tentang.html' },
     { label: 'Kontak & nomor darurat', href: 'kontak.html' },
     { label: 'Kebijakan Privasi', href: 'kebijakan-privasi.html' },
     { label: 'Syarat & Ketentuan', href: 'syarat-ketentuan.html' }
@@ -136,11 +136,10 @@
       '<a class="skip-link" href="#main">Lewati ke konten utama</a>' +
       '<header class="site-header">' +
       '<div class="container site-header__inner">' +
-      '<a href="index.html" class="brand" aria-label="Garda Muda Sehat, ke Beranda">' +
+      '<a href="index.html" class="brand" aria-label="Plasterine, ke Beranda">' +
       '<img src="' + LOGO_SRC + '" alt="" width="36" height="36" fetchpriority="high">' +
       '<span class="brand__text">' +
-      '<span class="brand__name">GMS</span>' +
-      '<span class="brand__sub">Garda Muda Sehat</span>' +
+      '<span class="brand__name"><span class="brand__plaste">Plaste</span><span class="brand__rine">rine</span></span>' +
       '</span>' +
       '</a>' +
       navHTML() +
@@ -173,14 +172,14 @@
       '<div class="container">' +
       '<div class="site-footer__grid">' +
       '<div class="stack-sm">' +
-      '<h2>Garda Muda Sehat</h2>' +
+      '<h2>Plasterine</h2>' +
       '<p>Situs edukasi kesehatan untuk remaja 12-21 tahun. Informasi di sini bersifat umum dan bukan pengganti pemeriksaan tenaga kesehatan.</p>' +
       '<p>Keadaan darurat: hubungi <a href="tel:112"><strong>112</strong></a> atau <a href="tel:119"><strong>119</strong></a>.</p>' +
       '</div>' +
       '<div><h2>Jelajahi</h2><ul>' + nav + '</ul></div>' +
       '<div><h2>Informasi</h2><ul>' + links + '</ul></div>' +
       '</div>' +
-      '<p class="site-footer__note small">Konten artikel belum ditinjau tenaga kesehatan. ' +
+      '<p class="site-footer__note small">Informasi bersifat edukasi umum dan bukan pengganti pemeriksaan dokter. ' +
       'Tekan <kbd>Esc</kbd> dua kali kapan saja untuk keluar cepat.</p>' +
       '</div>' +
       '</footer>';

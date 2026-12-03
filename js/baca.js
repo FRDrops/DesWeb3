@@ -21,18 +21,21 @@
   if (!art) {
     wrap.hidden = true;
     none.hidden = false;
-    document.title = 'Artikel tidak ditemukan | Garda Muda Sehat';
+    document.title = 'Artikel tidak ditemukan | Plasterine';
     return;
   }
 
   var k = A.kategori(art);
   var tgl = G.formatDate(G.parseDate(art.tanggal));
-  var t = art.tinjauan;
-  var tinjauan = t
-    ? '<span class="badge badge--green"><span class="ms" aria-hidden="true">task_alt</span>Ditinjau ' + G.esc(t.nama) + ' (' + G.esc(t.peran) + ')</span>'
-    : '<span class="badge badge--amber"><span class="ms" aria-hidden="true">pending</span>Belum ditinjau tenaga kesehatan</span>';
+  var sumberUrl = 'sumber.html?slug=' + encodeURIComponent(art.slug);
+  var sumberBadge =
+    '<a class="badge badge--blue badge--link" href="' + sumberUrl + '">' +
+    '<span class="ms" aria-hidden="true">article</span>' +
+    '<span>Sumber informasi</span>' +
+    '<span class="ms" aria-hidden="true">arrow_forward</span>' +
+    '</a>';
 
-  document.title = art.judul + ' | Garda Muda Sehat';
+  document.title = art.judul + ' | Plasterine';
   var desc = document.querySelector('meta[name="description"]');
   if (desc) desc.setAttribute('content', art.ringkasan);
 
@@ -42,7 +45,7 @@
     '<span class="muted small">' + art.menit + ' mnt baca &middot; <time datetime="' + art.tanggal + '">' + tgl + '</time></span></div>' +
     '<h1>' + G.esc(art.judul) + '</h1>' +
     '<p class="lead">' + G.esc(art.ringkasan) + '</p>' +
-    '<div>' + tinjauan + '</div>' +
+    '<div>' + sumberBadge + '</div>' +
     '</header>' +
     '<div class="prose">' + art.isi + '</div>' +
     '<aside class="card card--blue" aria-label="Ringkasan">' +
@@ -50,5 +53,5 @@
     '<p>' + G.esc(art.intinya) + '</p>' +
     '</aside>' +
     '<p class="muted small">Informasi ini untuk edukasi umum dan bukan pengganti pemeriksaan tenaga kesehatan. ' +
-    'Rujukan klinis untuk artikel ini belum dicantumkan dan akan ditambahkan setelah proses tinjauan.</p>';
+    'Baca penjelasan lebih lengkap, penulis dokter, dan rujukan medis di <a href="' + sumberUrl + '">halaman sumber informasi</a>.</p>';
 })();
