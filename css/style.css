@@ -1923,6 +1923,89 @@ fieldset {
   font-weight: 700;
 }
 
+/* ---------- 19b. Kartu ulasan pengguna ---------- */
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+}
+
+.review-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.review-avatar {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--r-pill);
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.review-card__who {
+  min-width: 0;
+}
+
+.review-card__who h3 {
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+
+.review-card__role {
+  font-size: 0.85rem;
+  color: var(--c-muted);
+}
+
+.review-card__rating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.review-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.125rem;
+  color: #c26a00;
+}
+
+.review-stars .ms {
+  font-size: 1.1rem;
+}
+
+.review-quote-icon {
+  color: var(--c-line);
+  font-size: 1.5rem;
+}
+
+.review-card__quote {
+  margin: 0;
+  color: var(--c-ink-2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.review-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--c-surface-3);
+  font-size: 0.825rem;
+  color: var(--c-muted);
+}
+
 /* ---------- 20. Animasi (sekali jalan) ---------- */
 @keyframes rise {
   from {
